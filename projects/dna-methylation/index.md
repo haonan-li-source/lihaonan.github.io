@@ -11,6 +11,8 @@ title: DNA Methylation Bayesian Structure Learning
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning">View GitHub repository</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/dna-weighted-compatibility.png" alt="Pair-weighted structural agreement for BIC AIC and BDeu"><figcaption>BDeu produced the highest pair-weighted structural agreement across adjacent CpG windows. The repository reports both pair-weighted and equal-weight dataset summaries.</figcaption></figure>
+
 ## Research question
 
 DNA methylation measurements can be represented as local triplets of binary CpG states. I investigated whether a Bayesian-network structure inferred from one triplet remains coherent when the genomic window moves by one CpG site. This tests whether local structure is reproducible across overlapping windows rather than being determined by one arbitrary boundary. The analysis separates local statistical compatibility from stronger claims about biological causation.

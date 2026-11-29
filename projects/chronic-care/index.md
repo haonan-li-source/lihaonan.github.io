@@ -11,6 +11,8 @@ title: Chronic Care Pathway Risk Modeling
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling">View repository and award evidence</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/chronic-care-clustering-summary.png" alt="Data preprocessing behavioral sequence encoding and four chronic care pathway clusters"><figcaption>The original DataFest phase encoded silence as a measurable care-pathway event and identified an acute unstable subgroup. The later statistical-modeling phase expanded the data integration and added prospective risk prediction and calibration.</figcaption></figure>
+
 ## Research question
 
 Long gaps in care are often treated as empty intervals. This project tested whether an interruption longer than 90 days could instead serve as a useful signal of later acute care. It progressed from sequence-based patient segmentation to prediction of unplanned emergency or inpatient events after the first month of a disease-specific pathway.

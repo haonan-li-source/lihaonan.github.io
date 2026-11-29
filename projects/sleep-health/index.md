@@ -11,6 +11,8 @@ title: Sleep, Stress, and Health
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/nonparametric-sleep-health">View code, report, and slides</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/sleep-stress-by-disorder.png" alt="Stress levels across sleep disorder categories"><figcaption>Stress distributions differed across participants with no diagnosed disorder, insomnia, and sleep apnea. The analysis uses rank-based inference and does not interpret the pattern as causal.</figcaption></figure>
+
 ## Research question
 
 The project examines relationships among sleep duration, sleep disorders, stress, physical activity, and lifestyle measures. Because stress is ordinal, several variables contain many ties, and distributions depart from normality, the analysis uses rank-based and distribution-free methods.

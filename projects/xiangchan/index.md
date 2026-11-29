@@ -7,9 +7,11 @@ title: Xiangchan AI Operations Platform
 
 # Xiangchan AI Operations Platform
 
-<div class="project-meta"><strong>Role:</strong> Project lead and full-stack developer &nbsp; · &nbsp; <strong>Recognition:</strong> Beijing Challenge Cup First Prize</div>
+<div class="project-meta"><strong>Role:</strong> Project lead and full-stack developer &nbsp; · &nbsp; <strong>Recognition:</strong> “Challenge Cup” Entrepreneurship Competition · Beijing First Prize</div>
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/xiangchan-ai-operations-platform">View code and documentation</a></div>
+
+<figure class="project-figure"><img src="../../assets/images/xiangchan-prototype.png" alt="Xiangchan AI operations platform local prototype"><figcaption>The local prototype organizes product intake, generation status, source evidence, review, and export as a traceable operating workflow.</figcaption></figure>
 
 ## Problem
 
@@ -30,7 +32,7 @@ Cooperatives, family farms, and rural businesses often lack a stable e-commerce 
 
 The curated release contains 22 automated tests covering API configuration, intake parsing, generation, retries, offline fallback, risk handling, and source constraints. API keys remain outside version control; the full demonstration can run without them through the local workflow.
 
-The project received First Prize in the “Qingzhi Future” special track of the “Qingchuang Beijing” 2026 “Challenge Cup” Capital University Student Entrepreneurship Plan Competition.
+The project received First Prize in the “Qingzhi Future” special track of the “Qingchuang Beijing” 2026 “Challenge Cup” Beijing College Student Entrepreneurship Plan Competition.
 
 ## Evaluation and conclusion
 

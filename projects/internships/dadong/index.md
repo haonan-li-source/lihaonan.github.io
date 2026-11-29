@@ -7,7 +7,7 @@ title: Dadong District Statistics Bureau Internship
 
 # Statistical Analysis Internship at the Statistics Bureau of Dadong District, Shenyang
 
-<div class="project-meta"><strong>Role:</strong> Statistical practice intern &nbsp; · &nbsp; <strong>Period:</strong> Jun–Aug 2024 &nbsp; · &nbsp; <strong>Focus:</strong> economic monitoring</div>
+<div class="project-meta"><strong>Role:</strong> Statistical analysis intern &nbsp; · &nbsp; <strong>Period:</strong> Jun–Aug 2024 &nbsp; · &nbsp; <strong>Focus:</strong> economic monitoring</div>
 
 <div class="project-actions"><a class="button" href="../">Browse all internship case studies</a></div>
 

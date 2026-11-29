@@ -12,6 +12,8 @@ description: Review-level sentiment analysis and anonymous customer profiling on
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis">View GitHub repository</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/yelp-customer-clusters.png" alt="Anonymous Tucson Yelp customer clusters"><figcaption>Four anonymous customer profiles based on rating, sentiment, and engagement measures. Raw review text and user identifiers are excluded from public outputs.</figcaption></figure>
+
 ## Research question
 
 This project examined how review language, star ratings, and engagement signals describe restaurant experiences in Tucson. The implementation focused on two questions: how review-level sentiment varies with ratings and time, and whether repeat reviewers form distinct anonymous customer profiles.

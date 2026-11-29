@@ -11,6 +11,8 @@ title: SafeTrace Asset Security Platform
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/safetrace-asset-security-platform">View repository and prototype</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/safetrace-geofence-demo.png" alt="Electronic geofence event with route device state and event log"><figcaption>A simulated electronic-geofence event in the runnable prototype. The route, device state, event log, and review status appear in one decision view.</figcaption></figure>
+
 ## Problem
 
 Asset-tracking products often stop at showing a location. SafeTrace explores the next decision layer: how asset type, route, geofence status, device health, time context, and emergency events can be organized into an understandable risk explanation and response prompt.
@@ -26,7 +28,7 @@ Asset-tracking products often stop at showing a location. SafeTrace explores the
 
 ## My contribution
 
-I led the technical work and contributed across product planning, prototype architecture, scenario design, rule logic, feasibility analysis, validation, and final materials. I developed and maintained the JavaScript prototype, including webpage interaction, route replay, geofence and SOS events, device-status views, structured logs, and explainable response prompts. Schedule and financial coordination were shared within the team, with another teammate taking primary responsibility for those areas.
+I led the technical work and contributed across product planning, prototype architecture, scenario design, rule logic, feasibility analysis, validation, and final materials. I developed and maintained the JavaScript prototype, including webpage interaction, route replay, geofence and SOS events, device-status views, structured logs, and explainable response prompts. Schedule and financial coordination were shared within the team.
 
 ## Result and validation boundary
 

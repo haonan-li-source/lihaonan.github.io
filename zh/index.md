@@ -56,7 +56,7 @@ description: 统计学、数据科学、生物医学数据、金融、实验与�
       <article class="research-card"><div class="card-topline"><span class="eyebrow">金融风险</span><span class="card-note">已发表论文</span></div><h3><a href="../projects/credit-risk/">个人信用违约风险建模</a></h3><p class="card-metric">约 15 万条记录 · 5 类模型 · ROC-AUC 0.8391</p><p>在严重类别不平衡下完成防止数据泄漏的统一比较，并讨论识别违约者与误判低风险借款人的实际取舍。</p><div class="research-tags"><span>不平衡学习</span><span>模型比较</span><span>论文发表</span></div></article>
       <article class="research-card"><div class="card-topline"><span class="eyebrow">实验系统</span><span class="card-note">第一发明人</span></div><h3><a href="../projects/ab-testing/">小样本 A/B 测试系统</a></h3><p class="card-metric">自适应分流 · 独立随机验证</p><p>面向小样本与冷启动实验设计双流框架，并引入置信度收缩和历史先验迁移。</p><div class="research-tags"><span>A/B 测试</span><span>统计推断</span><span>专利</span></div></article>
       <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>开发 Node.js 平台，将零散乡产信息转化为带来源、可复核的运营材料，并加入风险检查与离线兜底。</p><div class="research-tags"><span>Node.js</span><span>来源追溯</span><span>人工复核</span></div></article>
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">省市级优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 获15,000元校级创业项目资助</p><p>将定位器概念扩展为“感知—判断—响应”决策原型，用于电动车、行李和高价值资产场景。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
+      <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">省级优秀创业项目</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 获 15,000 元校级创业项目资助</p><p>将定位器概念扩展为“感知—判断—响应”决策原型，用于电动车、行李和高价值资产场景。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
     </div>
   </div>
 </section>
@@ -88,24 +88,24 @@ description: 统计学、数据科学、生物医学数据、金融、实验与�
 <section id="recognition" class="home-section recognition-section">
   <div class="section-shell">
     <div class="recognition-summary">
-      <div class="recognition-intro"><p class="section-kicker">荣誉与维度</p><strong class="recognition-total">60+</strong><h2>本科期间荣誉与资质</h2><p>涵盖学术竞赛、科研创新、领导力、志愿服务与体育。</p></div>
+      <div class="recognition-intro"><p class="section-kicker">荣誉与维度</p><strong class="recognition-total">60+</strong><h2>本科期间荣誉与资质</h2><p>涵盖学术竞赛、科研创新、领导力、志愿服务与体育。</p><p><strong>代表性资质：</strong>初级数据分析师证书、全国市场调查与分析专业技能证书。</p></div>
       <div class="recognition-levels" aria-label="各级荣誉数量"><div><strong>11</strong><span>项国家级或国际级</span></div><div><strong>6</strong><span>项省市级</span></div><div><strong>40+</strong><span>项校院级</span></div></div>
     </div>
     <div class="recognition-content">
       <div class="recognition-panel"><p class="panel-label">代表性荣誉</p><ul class="recognition-list">
         <li><time>2026</time><span><strong>ASA DataFest, Best Insight Award</strong><small>慢病诊疗路径与风险评估</small></span></li>
         <li><time>2026</time><span><strong>全国大学生统计建模大赛北京赛区二等奖</strong><small>慢病诊疗路径与急性事件风险研究</small></span></li>
-        <li><time>2026</time><span><strong>“挑战杯”首都大学生创业计划竞赛北京市一等奖</strong><small>乡产 AI 运营平台</small></span></li>
+        <li><time>2026</time><span><strong>“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛一等奖</strong><small>“青智未来”新质生产力专项赛 · 乡产 AI 运营平台</small></span></li>
         <li><time>2026</time><span><strong>厚璞奖章</strong><small>首都经济贸易大学统计与数据科学学院最高荣誉</small></span></li>
         <li><time>2025</time><span><strong>校长奖学金提名奖</strong><small>首都经济贸易大学校级最高荣誉</small></span></li>
-        <li><time>2025</time><span><strong>全国大学生“AI+”创新创业大赛全国一等奖</strong></span></li>
-        <li><time>2024</time><span><strong>全国大学生数学竞赛全国三等奖</strong><small>同时获北京市大学生数学竞赛一等奖</small></span></li>
+        <li><time>2025</time><span><strong>中国“AI Plus”创新创业挑战赛全国一等奖</strong></span></li>
+        <li><time>2024</time><span><strong>第十六届全国大学生数学竞赛全国三等奖</strong><small>第三十五届北京市大学生数学竞赛一等奖</small></span></li>
       </ul></div>
       <aside class="range-panel"><p class="panel-label">领导力与体育</p><div class="range-item"><h3>学生会执行主席</h3><p>领导统计与数据科学学院学生会，组织芳榳论坛、迎新等活动，累计覆盖近 1,000 名学生；统筹学院参加“一二九”合唱比赛并获优胜奖；在乔治梅森大学、阿尔伯塔大学等高校来访时作为学生代表参与交流。</p></div><div class="range-item"><h3>男子篮球队队长</h3><p>带领球队获 2026 年“学院杯”季军，创队史最佳成绩，并入选校级全明星阵容。</p></div><div class="range-item"><h3>400 米 · 56 秒</h3><p>获 2024 年校运会男子 400 米亚军，成绩达到国家三级运动员标准；另多次在校级 400 米与 1,500 米项目中获得名次。</p></div></aside>
     </div>
   </div>
 </section>
 
-<section class="home-section toolkit-section"><div class="section-shell toolkit-shell"><div><p class="section-kicker">工作工具</p><h2>根据问题选择方法，而不是反过来。</h2></div><div class="toolkit"><div class="tool-group"><strong>编程与数据</strong><span>Python · R · SQL · JavaScript · Node.js · NumPy · pandas · scikit-learn · LightGBM · SQLite</span></div><div class="tool-group"><strong>统计与评估</strong><span>贝叶斯网络 · 实验设计 · 非参数推断 · 时间序列 · 校准 · Bootstrap · SHAP</span></div><div class="tool-group"><strong>研究与应用</strong><span>Napari · Fiji · Haystack · Ollama · SPSS · FineBI · Excel · Git · LaTeX</span></div></div></div></section>
+<section class="home-section toolkit-section"><div class="section-shell toolkit-shell"><div><p class="section-kicker">工作工具</p><h2>根据问题选择方法，而不是反过来。</h2></div><div class="toolkit"><div class="tool-group"><strong>编程与数据</strong><span>Python · R · SQL · JavaScript · C++ · Linux · Docker · Node.js · NumPy · pandas · scikit-learn · LightGBM · SQLite</span></div><div class="tool-group"><strong>统计与评估</strong><span>贝叶斯网络 · 实验设计 · 非参数推断 · 时间序列 · 校准 · Bootstrap · SHAP</span></div><div class="tool-group"><strong>研究与应用</strong><span>Napari · Fiji · Haystack · Ollama · SPSS · FineBI · Excel · Git · LaTeX</span></div></div></div></section>
 
 <section class="contact-section"><div class="section-shell contact-panel"><div><p class="section-kicker">工作背后的证据</p><h2>打开完整项目页，查看方法、结果、局限与公开材料。</h2></div><div class="contact-actions"><a class="button button-primary" href="https://github.com/haonan-li-source">打开 GitHub</a><a class="button button-secondary" href="mailto:haonanli27@163.com">联系我</a></div></div></section>

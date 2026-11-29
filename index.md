@@ -139,6 +139,7 @@ description: Selected research, internships, and applied projects in statistics,
         <strong class="recognition-total">60+</strong>
         <h2>honors and credentials during undergraduate study</h2>
         <p>Spanning academic competitions, research and innovation, leadership, community service, and athletics.</p>
+        <p><strong>Selected credentials:</strong> Data Analyst Skills Certificate; National Professional Certificate in Market Research and Analysis.</p>
       </div>
       <div class="recognition-levels" aria-label="Recognition by level">
         <div><strong>11</strong><span>national or international</span></div>
@@ -153,11 +154,11 @@ description: Selected research, internships, and applied projects in statistics,
         <ul class="recognition-list">
           <li><time>2026</time><span><strong>ASA DataFest, Best Insight Award</strong><small>Healthcare pathway modeling and risk evaluation</small></span></li>
           <li><time>2026</time><span><strong>National College Student Statistical Modeling Competition, Beijing Division Second Prize</strong><small>Chronic-care pathway and acute-event risk research</small></span></li>
-          <li><time>2026</time><span><strong>“Challenge Cup” Beijing First Prize</strong><small>Xiangchan AI Operations Platform</small></span></li>
+          <li><time>2026</time><span><strong>“Qingchuang Beijing” “Challenge Cup” Beijing College Student Entrepreneurship Plan Competition, First Prize</strong><small>“Qingzhi Future” special track · Xiangchan AI Operations Platform</small></span></li>
           <li><time>2026</time><span><strong>Houpu Medal</strong><small>Highest honor of the CUEB School of Statistics and Data Science</small></span></li>
           <li><time>2025</time><span><strong>President’s Scholarship Nomination Award</strong><small>Highest university-level honor at CUEB</small></span></li>
-          <li><time>2025</time><span><strong>National College Student “AI Plus” Innovation and Entrepreneurship Competition, National First Prize</strong></span></li>
-          <li><time>2024</time><span><strong>National Mathematics Competition, National Third Prize</strong><small>Also received Beijing First Prize</small></span></li>
+          <li><time>2025</time><span><strong>China “AI Plus” Innovation and Entrepreneurship Challenge, National First Prize</strong></span></li>
+          <li><time>2024</time><span><strong>16th National College Students Mathematics Competition, National Third Prize</strong><small>35th Beijing College Students Mathematics Competition, First Prize</small></span></li>
         </ul>
       </div>
 
@@ -175,7 +176,7 @@ description: Selected research, internships, and applied projects in statistics,
   <div class="section-shell toolkit-shell">
     <div><p class="section-kicker">Working toolkit</p><h2>Methods selected for the question—not the other way around.</h2></div>
     <div class="toolkit">
-      <div class="tool-group"><strong>Programming and data</strong><span>Python · R · SQL · JavaScript · Node.js · NumPy · pandas · scikit-learn · LightGBM · SQLite</span></div>
+      <div class="tool-group"><strong>Programming and data</strong><span>Python · R · SQL · JavaScript · C++ · Linux · Docker · Node.js · NumPy · pandas · scikit-learn · LightGBM · SQLite</span></div>
       <div class="tool-group"><strong>Statistics and evaluation</strong><span>Bayesian networks · experimentation · nonparametric inference · time series · calibration · bootstrap · SHAP</span></div>
       <div class="tool-group"><strong>Research and application</strong><span>Napari · Fiji · Haystack · Ollama · SPSS · FineBI · Excel · Git · LaTeX</span></div>
     </div>

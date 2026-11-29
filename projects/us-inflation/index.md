@@ -11,6 +11,8 @@ title: U.S. Inflation and Monetary Policy
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/us-inflation-fred-analysis">View reproducible repository</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/us-inflation-trend.png" alt="U.S. headline and core CPI inflation from 2001 to 2026"><figcaption>Headline inflation moved more sharply than core inflation, particularly around the pandemic-era shock. The repository regenerates this figure from the included FRED data.</figcaption></figure>
+
 ## Research question
 
 This study examines how U.S. inflation co-moves with monetary, labor-market, energy-price, and real-activity indicators from 2000 through May 2026. The design emphasizes inflation persistence, post-pandemic shifts, time-series diagnostics, and robustness rather than treating conditional associations as causal effects.

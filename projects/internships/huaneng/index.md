@@ -23,7 +23,11 @@ The internship combined sector research and quantitative analysis for energy-rel
 - Identified result reliability, multimodal capability, and data recency as major adoption barriers, then translated use cases and reported pain points into a feature-priority matrix for internal intelligent-tool design.
 - Co-developed a locally deployed, source-traceable research assistant using Python, Haystack, Whisper, and Ollama for multi-format parsing, retrieval-based Q&A, meeting-note support, and research-draft assistance.
 - Built a dataset of 472 A-share IPOs across four boards and 31 industries.
-- Calculated opening, closing, VWAP, and allotment-adjusted returns, winsorized extreme values, compared boards with Kruskal-Wallis tests, and used robust regressions with board and industry controls.
+- Calculated opening, closing, VWAP, and allotment-adjusted returns, winsorized extreme values, compared boards with Kruskal-Wallis tests, and used robust regressions with year, board, and industry controls.
+
+## Analytical findings
+
+The pooled Kruskal-Wallis comparison indicated differences across boards (`p = 0.005`), but the difference was no longer significant after controlling for year. In robust regressions with year, board, and industry controls, higher offer prices and allotment rates were associated with lower first-day VWAP returns (both `p < 0.01`). These results supported a more risk-aware interpretation of IPO subscription opportunities rather than treating raw board averages as stable effects.
 
 ## Scale and outputs
 
