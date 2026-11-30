@@ -7,7 +7,7 @@ title: SafeTrace Asset Security Platform
 
 # SafeTrace Asset Security Decision Support
 
-<div class="project-meta"><strong>Role:</strong> Technical lead in a five-person team &nbsp; · &nbsp; <strong>Recognition:</strong> Provincial outstanding entrepreneurship project and RMB 15,000 university grant</div>
+<div class="project-meta"><strong>Role:</strong> Technical lead in a five-person team &nbsp; · &nbsp; <strong>Recognition:</strong> Beijing municipal-level entrepreneurship training project, rated Outstanding at completion</div>
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/safetrace-asset-security-platform">View repository and prototype</a></div>
 
@@ -41,5 +41,13 @@ An early tracker concept did not clearly show decision value. I reorganized the 
 ## View the prototype
 
 Open the static `index.html` file in a modern browser. No build step or external service is required.
+
+## Project materials
+
+The original documents and certificate are in Chinese because SafeTrace was completed through a Chinese university entrepreneurship program. Public copies were reviewed for privacy before publication.
+
+- [Business plan — Chinese original, public copy](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/reports/safetrace-business-plan-zh-public.pdf)
+- [Completion report — Chinese original, public excerpt](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/reports/safetrace-completion-report-zh-public-excerpt.pdf)
+- [Official Outstanding-completion certificate — Chinese original](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/evidence/safetrace-outstanding-completion-certificate.pdf)
 
 <div class="tag-list"><span>Asset Tracking</span><span>Risk Management</span><span>JavaScript</span><span>Geofencing</span><span>IoT Prototype</span></div>

@@ -91,9 +91,9 @@ description: Selected research, internships, and applied projects in statistics,
         <div class="research-tags"><span>Node.js</span><span>Traceability</span><span>Human review</span></div>
       </article>
       <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Provincial outstanding project</span></div>
+        <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>
         <h3><a href="./projects/safetrace/">SafeTrace Asset Security</a></h3>
-        <p class="card-metric">Three application scenarios · RMB 15,000 university entrepreneurship grant</p>
+        <p class="card-metric">Three application scenarios · Beijing municipal-level entrepreneurship training project</p>
         <p>Turned a tracking concept into an explainable sense–assess–respond prototype for e-bikes, luggage, and high-value assets.</p>
         <div class="research-tags"><span>JavaScript</span><span>Geofencing</span><span>Decision support</span></div>
       </article>
