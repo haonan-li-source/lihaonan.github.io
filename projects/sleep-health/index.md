@@ -28,16 +28,20 @@ The project examines relationships among sleep duration, sleep disorders, stress
 
 ## Key results
 
-- 374 complete records: 219 without a sleep disorder, 77 with insomnia, and 78 with sleep apnea.
-- Median sleep duration was 7.2 hours; sign-test p = 0.0011.
-- Stress comparison between disorder and no-disorder groups: p = 0.0025, with a Hodges-Lehmann shift of +1 stress point.
-- Sleep-duration differences across three groups: Kruskal-Wallis H = 248.39, p < 0.001.
-- High stress and sleep disorder: Fisher odds ratio = 6.01, p < 0.001.
-- Sleep duration and stress: Spearman ρ = -0.811.
+- **374 complete records:** 219 without a sleep disorder, 77 with insomnia, and 78 with sleep apnea.
+- Median sleep duration was **7.2 hours**; sign-test p = 0.0011.
+- Stress comparison between disorder and no-disorder groups: p = 0.0025, with a **Hodges-Lehmann shift of +1 stress point**.
+- Sleep-duration differences across three groups: **Kruskal-Wallis H = 248.39, p < 0.001**.
+- High stress and sleep disorder: **Fisher odds ratio = 6.01, p < 0.001**.
+- Sleep duration and stress: **Spearman ρ = -0.811**.
+
+<figure class="project-figure"><img src="../../assets/images/sleep-spearman-heatmap.png" alt="Spearman rank correlation matrix for sleep and lifestyle measures"><figcaption>The rank-correlation matrix highlights the strongest observed relationship: longer sleep duration was associated with lower stress. It also makes clear that the project reports associations rather than causal effects.</figcaption></figure>
+
+<figure class="project-figure"><img src="../../assets/images/sleep-activity-stress-smoother.png" alt="Nadaraya-Watson smoother for physical activity and stress"><figcaption>The nonparametric smoother explores a potentially nonlinear activity–stress pattern without imposing a linear functional form. It is descriptive because stress is ordinal and the study is cross-sectional.</figcaption></figure>
 
 ## Conclusion
 
-Shorter sleep and diagnosed sleep disorders were associated with higher stress in this observational sample, with consistent direction across group comparisons and rank correlation. The result supports further investigation of sleep and stress together, but the cross-sectional design cannot determine whether sleep changes stress, stress changes sleep, or both reflect other factors.
+**Shorter sleep and diagnosed sleep disorders were associated with higher stress in this observational sample, with consistent direction across group comparisons and rank correlation.** The result supports further investigation of sleep and stress together, but the cross-sectional design cannot determine whether sleep changes stress, stress changes sleep, or both reflect other factors.
 
 ## Challenge and solution
 

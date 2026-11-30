@@ -87,8 +87,8 @@ description: Selected research, internships, and applied projects in statistics,
         <div class="card-topline"><span class="eyebrow">Applied AI</span><span class="card-note">Beijing First Prize</span></div>
         <h3><a href="./projects/xiangchan/">Xiangchan AI Operations Platform</a></h3>
         <p class="card-metric">22 automated tests · five simulated product cases</p>
-        <p>Built a Node.js platform that turns fragmented rural-product information into source-aware, reviewable operating materials with risk checks and offline fallback.</p>
-        <div class="research-tags"><span>Node.js</span><span>Traceability</span><span>Human review</span></div>
+        <p>Built a guided One Person Company workflow that helps one rural entrepreneur turn fragmented product facts into source-aware, reviewable operating materials with risk checks and offline fallback.</p>
+        <div class="research-tags"><span>One-person operations</span><span>Traceability</span><span>Human review</span></div>
       </article>
       <article class="research-card">
         <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>

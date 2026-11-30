@@ -15,7 +15,7 @@ title: Xiangchan AI Operations Platform
 
 ## Problem
 
-Cooperatives, family farms, and rural businesses often lack a stable e-commerce operations team. Product facts are fragmented, promotional materials are inconsistent, and external AI services may fail or produce unsupported claims. Xiangchan turns product information into a reviewable operations package rather than a single untraceable text response.
+Cooperatives, family farms, and rural businesses often lack a stable e-commerce operations team. Product facts are fragmented, promotional materials are inconsistent, and external AI services may fail or produce unsupported claims. Xiangchan turns product information into a reviewable operations package rather than a single untraceable text response. Its **One Person Company** design lets one operator complete a guided intake-to-export workflow without first assembling a full e-commerce team; the term describes an operating model, not the legal creation of a company.
 
 ## What I built
 
@@ -27,16 +27,17 @@ Cooperatives, family farms, and rural businesses often lack a stable e-commerce 
 - Content checks for medical claims, government endorsement, guaranteed returns, and unsupported product facts.
 - JSON, Markdown, and printable-page export.
 - Local templates and rule-based fallback when external services are unavailable.
+- Plain-language prompts and a continuous guided workflow that reduce tool switching and lower the technical barrier for rural entrepreneurs with limited experience using advanced AI systems.
 
 ## Engineering and testing
 
-The curated release contains 22 automated tests covering API configuration, intake parsing, generation, retries, offline fallback, risk handling, and source constraints. API keys remain outside version control; the full demonstration can run without them through the local workflow.
+The curated release contains **22 automated tests** covering API configuration, intake parsing, generation, retries, offline fallback, risk handling, and source constraints. API keys remain outside version control; the full demonstration can run without them through the local workflow.
 
-The project received First Prize in the “Qingzhi Future” special track of the “Qingchuang Beijing” 2026 “Challenge Cup” Beijing College Student Entrepreneurship Plan Competition.
+The project received **First Prize** in the “Qingzhi Future” special track of the “Qingchuang Beijing” 2026 “Challenge Cup” Beijing College Student Entrepreneurship Plan Competition.
 
 ## Evaluation and conclusion
 
-Five simulated agricultural-product cases exercised the complete intake-to-export workflow, and all 22 release tests passed. The current evidence supports workflow completeness, traceability, and failure handling. It does not yet establish time savings, sales uplift, or adoption in real cooperatives; those outcomes require a field pilot with consented users and predefined measures.
+Five simulated agricultural-product cases exercised the complete intake-to-export workflow, and **all 22 release tests passed**. The current evidence supports workflow completeness, traceability, accessibility of the guided interface, and failure handling. It does not yet establish time savings, sales uplift, or adoption in real cooperatives; those outcomes require a field pilot with consented users and predefined measures.
 
 ## Challenge and solution
 
@@ -52,4 +53,4 @@ npm start
 
 Open `http://127.0.0.1:4173`.
 
-<div class="tag-list"><span>AI Workflow</span><span>Node.js</span><span>Decision Support</span><span>Rural E-commerce</span><span>Human in the Loop</span></div>
+<div class="tag-list"><span>One Person Company</span><span>AI Workflow</span><span>Node.js</span><span>Rural E-commerce</span><span>Human in the Loop</span></div>

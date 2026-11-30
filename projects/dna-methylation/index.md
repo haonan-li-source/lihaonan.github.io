@@ -32,16 +32,31 @@ Under the supervision of Prof. Pearson Antony, I designed and implemented the co
 
 ## Key results
 
-- Processed 650,152 input triplets and retained 634,824 after quality control (97.64%).
-- Evaluated approximately 15.87 million triplet–structure combinations.
-- Compared 461,271 overlapping-triplet pairs.
-- Pair-weighted agreement reached 89.35% for BDeu, 87.65% for BIC, and 85.26% for AIC.
-- The equal-weight dataset mean for BDeu was 87.60%.
-- Estimated local persistence included P(1→1) = 0.8369, P(0→0) = 0.3858, and stationary methylated-state probability π1 = 0.7902.
+- Processed **650,152 input triplets** and retained **634,824 after quality control (97.64%)**.
+- Evaluated approximately **15.87 million triplet–structure combinations**.
+- Compared **461,271 overlapping-triplet pairs**.
+- Pair-weighted agreement reached **89.35% for BDeu**, 87.65% for BIC, and 85.26% for AIC.
+- The equal-weight dataset mean for BDeu was **87.60%**.
+- Estimated local persistence included **P(1→1) = 0.8369** and stationary methylated-state probability **π1 = 0.7902**.
+
+<figure class="project-figure"><img src="../../assets/images/dna-bic-bdeu-scatter.png" alt="Dataset-level BIC and BDeu structural compatibility"><figcaption>Each point is one ENCODE dataset. Many points lie above the equality line, showing where BDeu produced higher adjacent-window compatibility than BIC while preserving cross-dataset heterogeneity.</figcaption></figure>
+
+## Local Markov-chain derivation
+
+For each observed binary triplet state (a, b, c), I retained all eight ordered states and counted both adjacent transitions, a→b and b→c. Row-normalizing the four aggregate transition counts produced the empirical local matrix:
+
+| From state | To 0 | To 1 |
+|---|---:|---:|
+| 0 | 0.3858 | 0.6142 |
+| 1 | 0.1631 | 0.8369 |
+
+Solving π = πP gives π = (0.2098, 0.7902). Positive cross-state probabilities make the fitted two-state chain irreducible, and positive self-transition probabilities make it aperiodic, so its stationary distribution is unique.
+
+<figure class="project-figure"><img src="../../assets/images/dna-markov-transition-matrix.png" alt="Empirical local Markov transition matrices for all input triplets and retained triplets"><figcaption>The fitted local state process shows strong persistence in the methylated state. This is a descriptive estimate from adjacent positions within observed triplets, not proof that the entire genomic CpG sequence is a stationary first-order Markov chain.</figcaption></figure>
 
 ## Conclusion
 
-Both weighting schemes indicate that adjacent windows usually retain compatible local dependence structures, with BDeu giving the highest agreement. The eight-state theoretical extension also shows that position exchangeability is not the same as CpG independence: without additional restrictions, the stationary joint distribution generally supports a complete three-node graph. The observed stability therefore supports local reproducibility, not a unique sparse causal network.
+**Both weighting schemes indicate that adjacent windows usually retain compatible local dependence structures, with BDeu giving the highest agreement.** The eight-state theoretical extension also shows that position exchangeability is not the same as CpG independence: without additional restrictions, the stationary joint distribution generally supports a complete three-node graph. The observed stability therefore supports local reproducibility, not a unique sparse causal network.
 
 ## Challenge and solution
 
