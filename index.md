@@ -59,7 +59,7 @@ description: Selected research, internships, and applied projects in statistics,
         <div class="card-topline"><span class="eyebrow">Computational biology</span><span class="card-note">Main researcher</span></div>
         <h3><a href="./projects/dna-methylation/">DNA Methylation Bayesian Structure Learning</a></h3>
         <p class="card-metric">121 datasets · 15.87M structure scores · 461,271 window pairs</p>
-        <p>Built an exhaustive local structure-learning workflow for CpG triplets, separated equivalence-aware agreement from causal interpretation, and connected Bayesian networks with methylation-state transition models.</p>
+        <p>Scored all 25 three-node DAGs across CpG triplets, tested adjacent-window stability, and extended a birth–death methylation-class model to eight ordered states. The stationary derivation showed that exchangeability does not imply CpG independence and cannot by itself identify a sparse causal graph.</p>
         <div class="research-tags"><span>Bayesian networks</span><span>Markov chains</span><span>Python</span></div>
       </article>
       <article class="research-card">
@@ -87,8 +87,8 @@ description: Selected research, internships, and applied projects in statistics,
         <div class="card-topline"><span class="eyebrow">Applied AI</span><span class="card-note">Beijing First Prize</span></div>
         <h3><a href="./projects/xiangchan/">Xiangchan AI Operations Platform</a></h3>
         <p class="card-metric">22 automated tests · five simulated product cases</p>
-        <p>Built a guided One Person Company workflow that helps one rural entrepreneur turn fragmented product facts into source-aware, reviewable operating materials with risk checks and offline fallback.</p>
-        <div class="research-tags"><span>One-person operations</span><span>Traceability</span><span>Human review</span></div>
+        <p>Built a guided rural-product operations workflow that helps a single operator turn fragmented product facts into source-aware, reviewable materials, with risk checks, human confirmation, and offline fallback.</p>
+        <div class="research-tags"><span>Guided workflow</span><span>Traceability</span><span>Human review</span></div>
       </article>
       <article class="research-card">
         <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>
