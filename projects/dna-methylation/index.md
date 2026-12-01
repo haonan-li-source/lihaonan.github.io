@@ -28,7 +28,7 @@ Under the supervision of Prof. Pearson Antony, I designed and implemented the co
 - Exhaustively scored all 25 three-node DAGs with BIC, AIC, and BDeu.
 - Grouped structures by statistical equivalence and compared adjacent overlapping triplets.
 - Reported both pair-weighted agreement and equal-weight dataset averages.
-- Estimated empirical local transitions and an eight-state Markov representation.
+- Extended a birth–death Markov model defined over methylation-count classes to an eight-state symbolic system for ordered three-site patterns, then estimated empirical local transitions.
 
 ## Key results
 
@@ -56,7 +56,7 @@ Solving π = πP gives π = (0.2098, 0.7902). Positive cross-state probabilities
 
 ## Conclusion
 
-**Both weighting schemes indicate that adjacent windows usually retain compatible local dependence structures, with BDeu giving the highest agreement.** The eight-state theoretical extension also shows that position exchangeability is not the same as CpG independence: without additional restrictions, the stationary joint distribution generally supports a complete three-node graph. The observed stability therefore supports local reproducibility, not a unique sparse causal network.
+**Both weighting schemes indicate that adjacent windows usually retain compatible local dependence structures, with BDeu giving the highest agreement.** The theoretical extension from methylation-class birth–death dynamics to eight ordered states also shows that position exchangeability is not the same as CpG independence: without additional restrictions, the stationary joint distribution generally supports a complete three-node graph. The observed stability therefore supports local reproducibility, not a unique sparse causal network.
 
 ## Challenge and solution
 

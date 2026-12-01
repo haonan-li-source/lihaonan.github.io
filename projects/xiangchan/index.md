@@ -37,7 +37,7 @@ The project received **First Prize** in the “Qingzhi Future” special track o
 
 ## Evaluation and conclusion
 
-Five simulated agricultural-product cases exercised the complete intake-to-export workflow, and **all 22 release tests passed**. The current evidence supports workflow completeness, traceability, accessibility of the guided interface, and failure handling. It does not yet establish time savings, sales uplift, or adoption in real cooperatives; those outcomes require a field pilot with consented users and predefined measures.
+Five simulated agricultural-product cases compared the manual and platform-assisted workflows on **processing time, output completeness, and revision counts** while exercising the complete intake-to-export workflow; **all 22 release tests passed**. The current evidence supports workflow completeness, traceability, accessibility of the guided interface, and failure handling. It does not yet establish time savings, sales uplift, or adoption in real cooperatives; those outcomes require a field pilot with consented users and predefined measures.
 
 ## Challenge and solution
 

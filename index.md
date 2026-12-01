@@ -93,7 +93,7 @@ description: Selected research, internships, and applied projects in statistics,
       <article class="research-card">
         <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>
         <h3><a href="./projects/safetrace/">SafeTrace Asset Security</a></h3>
-        <p class="card-metric">Three application scenarios · Beijing municipal-level entrepreneurship training project</p>
+        <p class="card-metric">Three application scenarios · Municipal-level Outstanding project · RMB 15,000 grant</p>
         <p>Turned a tracking concept into an explainable sense–assess–respond prototype for e-bikes, luggage, and high-value assets.</p>
         <div class="research-tags"><span>JavaScript</span><span>Geofencing</span><span>Decision support</span></div>
       </article>
@@ -177,7 +177,7 @@ description: Selected research, internships, and applied projects in statistics,
     <div><p class="section-kicker">Working toolkit</p><h2>Methods selected for the question—not the other way around.</h2></div>
     <div class="toolkit">
       <div class="tool-group"><strong>Programming and data</strong><span>Python · R · SQL · JavaScript · C++ · Linux · Docker · Node.js · NumPy · pandas · scikit-learn · LightGBM · SQLite</span></div>
-      <div class="tool-group"><strong>Statistics and evaluation</strong><span>Bayesian networks · experimentation · nonparametric inference · time series · calibration · bootstrap · SHAP</span></div>
+      <div class="tool-group"><strong>Statistics and evaluation</strong><span>Bayesian networks · clustering · imbalanced classification · experimentation · nonparametric inference · time series · probability calibration · bootstrap · SHAP</span></div>
       <div class="tool-group"><strong>Research and application</strong><span>Napari · Fiji · Haystack · Ollama · SPSS · FineBI · Excel · Git · LaTeX</span></div>
     </div>
   </div>

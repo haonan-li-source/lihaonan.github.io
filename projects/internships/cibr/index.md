@@ -13,7 +13,7 @@ title: Chinese Institute for Brain Research Internship
 
 ## Research context
 
-The study examined whether the molecular identity of individual neurons is associated with their functional responses to stimuli. The workflow linked measurements from the same neurons across in vivo GCaMP imaging, ex vivo and post-expansion three-dimensional microscopy, and EASI-FISH gene-expression measurements.
+This CaRMA-inspired study examined whether the molecular identity of individual neurons is associated with their functional responses to stimuli. The workflow linked measurements from the same neurons across in vivo GCaMP imaging, ex vivo and post-expansion three-dimensional microscopy, and EASI-FISH gene-expression measurements.
 
 ## My contribution
 

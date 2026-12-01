@@ -7,7 +7,7 @@ title: Huaneng Investment Management Internship
 
 # Investment Research and Data Analysis Internship at Huaneng Investment Management
 
-<div class="project-meta"><strong>Role:</strong> Investment research and data-analysis intern &nbsp; · &nbsp; <strong>Period:</strong> Jul–Sep 2025</div>
+<div class="project-meta"><strong>Role:</strong> R&amp;D intern, investment research and data analysis &nbsp; · &nbsp; <strong>Period:</strong> Jul–Sep 2025</div>
 
 <div class="project-actions"><a class="button" href="../">Browse all internship case studies</a></div>
 

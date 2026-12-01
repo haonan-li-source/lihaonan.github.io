@@ -34,7 +34,7 @@ I led data integration, encounter deduplication, pathway construction, feature d
 
 - Reconstructed 65,705 disease-specific pathways for 52,851 patients from approximately 7.68 million encounters.
 - Identified an acutely unstable group representing 4.7% of patients; 59.2% of its post-interruption returns involved emergency or inpatient care.
-- Achieved PR-AUC 0.187 against a 0.061 prevalence baseline and ROC-AUC 0.752.
+- Achieved **PR-AUC 0.187—approximately 3.1 times the 0.061 prevalence baseline**—and ROC-AUC 0.752.
 - The highest-risk decile captured 33.7% of subsequent acute events.
 - After Platt calibration, the Brier score was 0.054 versus a 0.058 event-rate baseline.
 - A separate 180-day retrospective analysis found a 10.1% acute-event rate in the interrupted-follow-up group versus 1.0% in the stable-follow-up group.
