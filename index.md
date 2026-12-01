@@ -49,16 +49,16 @@ description: A quantitative research portfolio using statistical modeling, machi
 <section id="work" class="home-section section-white">
   <div class="section-shell">
     <div class="section-heading">
-      <div><p class="section-kicker">Research and innovation</p><h2>Three areas of strength</h2></div>
-      <p>Six projects organized by the capabilities they demonstrate: rigorous inference and experimentation, predictive risk modeling, and applied decision systems.</p>
+      <div><p class="section-kicker">Research and innovation</p><h2>Selected research &amp; projects</h2></div>
+      <p>Six projects organized around statistical study design, machine learning and prediction, and the translation of analysis into decision-oriented data systems.</p>
     </div>
 
     <p class="card-hint">Select any project to open its complete case study, including methods, results, limitations, and public artifacts.</p>
     <div class="project-tracks">
       <section class="project-track track-inference" aria-labelledby="track-inference-title">
         <div class="track-heading">
-          <div><p class="track-label">Statistical foundations</p><h3 id="track-inference-title">Statistical Inference &amp; Experimentation</h3></div>
-          <p>Designing defensible analyses for questions about structure, uncertainty, and experimental validity.</p>
+          <div><p class="track-label">Statistical foundations</p><h3 id="track-inference-title">Statistical Inference, Experimentation &amp; Study Design</h3></div>
+          <p>Designing defensible analyses for questions about structure, uncertainty, study design, and experimental validity.</p>
         </div>
         <div class="research-grid">
           <article class="research-card">
@@ -80,8 +80,8 @@ description: A quantitative research portfolio using statistical modeling, machi
 
       <section class="project-track track-risk" aria-labelledby="track-risk-title">
         <div class="track-heading">
-          <div><p class="track-label">Modeling for decisions</p><h3 id="track-risk-title">Predictive Modeling &amp; Risk Analytics</h3></div>
-          <p>Building, validating, and interpreting models for consequential healthcare and financial decisions.</p>
+          <div><p class="track-label">Modeling for decisions</p><h3 id="track-risk-title">Machine Learning &amp; Predictive Analytics</h3></div>
+          <p>Building, validating, and interpreting machine-learning models for consequential healthcare and financial decisions.</p>
         </div>
         <div class="research-grid">
           <article class="research-card">
@@ -103,8 +103,8 @@ description: A quantitative research portfolio using statistical modeling, machi
 
       <section class="project-track track-systems" aria-labelledby="track-systems-title">
         <div class="track-heading">
-          <div><p class="track-label">From analysis to use</p><h3 id="track-systems-title">Applied AI &amp; Decision Systems</h3></div>
-          <p>Turning analytical logic into reviewable tools and guided workflows for real operating contexts.</p>
+          <div><p class="track-label">From analysis to use</p><h3 id="track-systems-title">Decision Analytics &amp; Data Systems</h3></div>
+          <p>Turning analytical logic into reviewable data systems and guided workflows for real operating contexts.</p>
         </div>
         <div class="research-grid">
           <article class="research-card">
