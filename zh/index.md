@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 李昊男 | 定量研究作品集
-description: 统计学、数据科学、生物医学数据、金融、实验与决策系统方向的代表性研究、实习与应用项目。
+description: 运用统计建模、机器学习与可复现工程方法，将复杂数据转化为可评估、可解释并能实际使用的决策依据。
 ---
 
 <section class="hero">
@@ -9,7 +9,7 @@ description: 统计学、数据科学、生物医学数据、金融、实验与�
     <div class="hero-copy">
       <p class="section-kicker">作品集 · 统计学 / 数据科学</p>
       <h1>李昊男</h1>
-      <p class="hero-statement">我希望将定量项目从一个准确问题，推进到可核验的证据、严谨评估与可使用的结果。</p>
+      <p class="hero-statement">我运用统计建模、机器学习与可复现工程方法，将复杂数据转化为可评估、可解释并能实际使用的决策依据。</p>
       <p class="hero-lead">我在亚利桑那大学学习数据科学，同时在首都经济贸易大学学习统计学。本作品集不仅列出项目名称，而是展示代表性工作背后的方法、判断、局限与可公开成果。</p>
       <div class="hero-actions">
         <a class="button button-primary" href="#work">查看代表项目</a>
@@ -46,17 +46,32 @@ description: 统计学、数据科学、生物医学数据、金融、实验与�
 <section id="work" class="home-section section-white">
   <div class="section-shell">
     <div class="section-heading">
-      <div><p class="section-kicker">科研与创新</p><h2>代表项目</h2></div>
-      <p>六个项目涵盖计算生物学、医疗、金融、实验设计、应用型 AI 与风险系统。每张卡片概括问题、规模、方法与结果。</p>
+      <div><p class="section-kicker">科研与创新</p><h2>三条能力主线</h2></div>
+      <p>六个项目按照主要体现的能力组织：严谨的统计推断与实验设计、面向决策的预测建模，以及可实际使用的应用型系统。</p>
     </div>
     <p class="card-hint">点击任意项目可查看完整记录，包括方法、结果、局限与公开材料。</p>
-    <div class="research-grid">
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">计算生物学</span><span class="card-note">主要研究者</span></div><h3><a href="../projects/dna-methylation/">DNA 甲基化贝叶斯结构学习</a></h3><p class="card-metric">121 个数据集 · 约 1,587 万次结构评分 · 461,271 对窗口</p><p>对全部 25 种三节点 DAG 评分并检验相邻窗口稳定性，同时将生灭过程扩展到八个有序甲基化状态。稳态分布推导表明，可交换性不等同于位点独立，也无法单独识别稀疏因果图。</p><div class="research-tags"><span>贝叶斯网络</span><span>马尔可夫链</span><span>Python</span></div></article>
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">医疗分析</span><span class="card-note">两项竞赛奖项</span></div><h3><a href="../projects/chronic-care/">慢病诊疗路径风险建模</a></h3><p class="card-metric">768 万条就诊记录 · 65,705 条路径 · PR-AUC 0.187</p><p>重构纵向诊疗序列，建立经过时间验证的急性事件模型，并完成校准、亚组检查和诊疗路径特征解释。</p><div class="research-tags"><span>纵向数据</span><span>LightGBM</span><span>模型校准</span></div></article>
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">金融风险</span><span class="card-note">已发表论文</span></div><h3><a href="../projects/credit-risk/">个人信用违约风险建模</a></h3><p class="card-metric">约 15 万条记录 · 5 类模型 · ROC-AUC 0.8391</p><p>在严重类别不平衡下完成防止数据泄漏的统一比较，并讨论识别违约者与误判低风险借款人的实际取舍。</p><div class="research-tags"><span>不平衡学习</span><span>模型比较</span><span>论文发表</span></div></article>
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">实验系统</span><span class="card-note">第一发明人</span></div><h3><a href="../projects/ab-testing/">小样本 A/B 测试系统</a></h3><p class="card-metric">自适应分流 · 独立随机验证</p><p>面向小样本与冷启动实验设计双流框架，并引入置信度收缩和历史先验迁移。</p><div class="research-tags"><span>A/B 测试</span><span>统计推断</span><span>专利</span></div></article>
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>构建面向乡村经营者的一体化引导流程，帮助单个使用者把零散产品事实转化为带来源、可复核的运营材料，并加入风险检查、人工确认与离线兜底。</p><div class="research-tags"><span>引导式流程</span><span>来源追溯</span><span>人工复核</span></div></article>
-      <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>将定位器概念扩展为“感知—判断—响应”决策原型，用于电动车、行李和高价值资产场景。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
+    <div class="project-tracks">
+      <section class="project-track track-inference" aria-labelledby="zh-track-inference-title">
+        <div class="track-heading"><div><p class="track-label">统计基础</p><h3 id="zh-track-inference-title">统计推断与实验设计</h3></div><p>围绕结构、依赖关系、不确定性与实验有效性，设计可检验、可辩护的分析方案。</p></div>
+        <div class="research-grid">
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">计算生物学</span><span class="card-note">主要研究者</span></div><h3><a href="../projects/dna-methylation/">DNA 甲基化贝叶斯结构学习</a></h3><p class="card-metric">121 个数据集 · 约 1,587 万次结构评分 · 461,271 对窗口</p><p>对全部 25 种三节点 DAG 评分并检验相邻窗口稳定性，同时将生灭过程扩展到八个有序甲基化状态。稳态分布推导表明，可交换性不等同于位点独立，也无法单独识别稀疏因果图。</p><div class="research-tags"><span>贝叶斯网络</span><span>马尔可夫链</span><span>Python</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">实验系统</span><span class="card-note">第一发明人</span></div><h3><a href="../projects/ab-testing/">小样本 A/B 测试系统</a></h3><p class="card-metric">自适应分流 · 独立随机验证</p><p>面向小样本与冷启动实验设计双流框架，并引入置信度收缩和历史先验迁移。</p><div class="research-tags"><span>A/B 测试</span><span>统计推断</span><span>专利</span></div></article>
+        </div>
+      </section>
+      <section class="project-track track-risk" aria-labelledby="zh-track-risk-title">
+        <div class="track-heading"><div><p class="track-label">面向决策的建模</p><h3 id="zh-track-risk-title">预测建模与风险分析</h3></div><p>面向医疗与金融决策，完成模型构建、验证、校准、比较与结果解释。</p></div>
+        <div class="research-grid">
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">医疗分析</span><span class="card-note">两项竞赛奖项</span></div><h3><a href="../projects/chronic-care/">慢病诊疗路径风险建模</a></h3><p class="card-metric">768 万条就诊记录 · 65,705 条路径 · PR-AUC 0.187</p><p>重构纵向诊疗序列，建立经过时间验证的急性事件模型，并完成校准、亚组检查和诊疗路径特征解释。</p><div class="research-tags"><span>纵向数据</span><span>LightGBM</span><span>模型校准</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">金融风险</span><span class="card-note">已发表论文</span></div><h3><a href="../projects/credit-risk/">个人信用违约风险建模</a></h3><p class="card-metric">约 15 万条记录 · 5 类模型 · ROC-AUC 0.8391</p><p>在严重类别不平衡下完成防止数据泄漏的统一比较，并讨论识别违约者与误判低风险借款人的实际取舍。</p><div class="research-tags"><span>不平衡学习</span><span>模型比较</span><span>论文发表</span></div></article>
+        </div>
+      </section>
+      <section class="project-track track-systems" aria-labelledby="zh-track-systems-title">
+        <div class="track-heading"><div><p class="track-label">从分析到使用</p><h3 id="zh-track-systems-title">应用型 AI 与决策系统</h3></div><p>将分析逻辑转化为面向真实使用场景的可复核工具与引导式工作流程。</p></div>
+        <div class="research-grid">
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>构建面向乡村经营者的一体化引导流程，帮助单个使用者把零散产品事实转化为带来源、可复核的运营材料，并加入风险检查、人工确认与离线兜底。</p><div class="research-tags"><span>引导式流程</span><span>来源追溯</span><span>人工复核</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>将定位器概念扩展为“感知—判断—响应”决策原型，用于电动车、行李和高价值资产场景。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
+        </div>
+      </section>
     </div>
   </div>
 </section>

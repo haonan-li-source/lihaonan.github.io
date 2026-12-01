@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Haonan Li | Quantitative Research Portfolio
-description: Selected research, internships, and applied projects in statistics, data science, biomedical data, finance, experimentation, and decision systems.
+description: A quantitative research portfolio using statistical modeling, machine learning, and reproducible engineering to turn complex data into evaluated, explainable decisions.
 ---
 
 <section class="hero">
@@ -9,7 +9,7 @@ description: Selected research, internships, and applied projects in statistics,
     <div class="hero-copy">
       <p class="section-kicker">Portfolio · Statistics / Data Science</p>
       <h1>Haonan Li</h1>
-      <p class="hero-statement">I build quantitative work that moves from a precise question to evidence, evaluation, and a usable result.</p>
+      <p class="hero-statement">I use statistical modeling, machine learning, and reproducible engineering to turn complex data into decisions that can be evaluated, explained, and used.</p>
       <p class="hero-lead">I study Data Science at the University of Arizona and Statistics at Capital University of Economics and Business. This portfolio opens the methods, decisions, limitations, and public artifacts behind selected work in biomedical data, finance, experimentation, and applied systems.</p>
       <div class="hero-actions">
         <a class="button button-primary" href="#work">View selected work</a>
@@ -49,54 +49,80 @@ description: Selected research, internships, and applied projects in statistics,
 <section id="work" class="home-section section-white">
   <div class="section-shell">
     <div class="section-heading">
-      <div><p class="section-kicker">Research and innovation</p><h2>Selected projects</h2></div>
-      <p>Six projects spanning computational biology, healthcare, finance, experimentation, applied AI, and risk systems. Each card summarizes the problem, scale, methods, and result.</p>
+      <div><p class="section-kicker">Research and innovation</p><h2>Three areas of strength</h2></div>
+      <p>Six projects organized by the capabilities they demonstrate: rigorous inference and experimentation, predictive risk modeling, and applied decision systems.</p>
     </div>
 
     <p class="card-hint">Select any project to open its complete case study, including methods, results, limitations, and public artifacts.</p>
-    <div class="research-grid">
-      <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Computational biology</span><span class="card-note">Main researcher</span></div>
-        <h3><a href="./projects/dna-methylation/">DNA Methylation Bayesian Structure Learning</a></h3>
-        <p class="card-metric">121 datasets · 15.87M structure scores · 461,271 window pairs</p>
-        <p>Scored all 25 three-node DAGs across CpG triplets, tested adjacent-window stability, and extended a birth–death methylation-class model to eight ordered states. The stationary derivation showed that exchangeability does not imply CpG independence and cannot by itself identify a sparse causal graph.</p>
-        <div class="research-tags"><span>Bayesian networks</span><span>Markov chains</span><span>Python</span></div>
-      </article>
-      <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Healthcare analytics</span><span class="card-note">Two competition awards</span></div>
-        <h3><a href="./projects/chronic-care/">Chronic Care Pathway Risk Modeling</a></h3>
-        <p class="card-metric">7.68M encounters · 65,705 pathways · PR-AUC 0.187</p>
-        <p>Reconstructed longitudinal care sequences and developed a temporally validated acute-event model with calibration, subgroup checks, and clinically interpretable pathway features.</p>
-        <div class="research-tags"><span>Longitudinal data</span><span>LightGBM</span><span>Calibration</span></div>
-      </article>
-      <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Financial risk</span><span class="card-note">Published paper</span></div>
-        <h3><a href="./projects/credit-risk/">Personal Credit Default Risk Modeling</a></h3>
-        <p class="card-metric">150,000 records · five models · ROC-AUC 0.8391</p>
-        <p>Completed a leakage-aware comparison under severe class imbalance and interpreted the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers.</p>
-        <div class="research-tags"><span>Imbalanced learning</span><span>Model comparison</span><span>Publication</span></div>
-      </article>
-      <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Experimentation</span><span class="card-note">First-named inventor</span></div>
-        <h3><a href="./projects/ab-testing/">Small-Sample A/B Testing System</a></h3>
-        <p class="card-metric">Adaptive allocation · independent randomized validation</p>
-        <p>Designed a dual-stream framework for sparse and cold-start experiments, with confidence-aware shrinkage and historical-prior transfer.</p>
-        <div class="research-tags"><span>A/B testing</span><span>Statistical inference</span><span>Patent</span></div>
-      </article>
-      <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Applied AI</span><span class="card-note">Beijing First Prize</span></div>
-        <h3><a href="./projects/xiangchan/">Xiangchan AI Operations Platform</a></h3>
-        <p class="card-metric">22 automated tests · five simulated product cases</p>
-        <p>Built a guided rural-product operations workflow that helps a single operator turn fragmented product facts into source-aware, reviewable materials, with risk checks, human confirmation, and offline fallback.</p>
-        <div class="research-tags"><span>Guided workflow</span><span>Traceability</span><span>Human review</span></div>
-      </article>
-      <article class="research-card">
-        <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>
-        <h3><a href="./projects/safetrace/">SafeTrace Asset Security</a></h3>
-        <p class="card-metric">Three application scenarios · Municipal-level Outstanding project · RMB 15,000 grant</p>
-        <p>Turned a tracking concept into an explainable sense–assess–respond prototype for e-bikes, luggage, and high-value assets.</p>
-        <div class="research-tags"><span>JavaScript</span><span>Geofencing</span><span>Decision support</span></div>
-      </article>
+    <div class="project-tracks">
+      <section class="project-track track-inference" aria-labelledby="track-inference-title">
+        <div class="track-heading">
+          <div><p class="track-label">Statistical foundations</p><h3 id="track-inference-title">Statistical Inference &amp; Experimentation</h3></div>
+          <p>Designing defensible analyses for questions about structure, uncertainty, and experimental validity.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="card-topline"><span class="eyebrow">Computational biology</span><span class="card-note">Main researcher</span></div>
+            <h3><a href="./projects/dna-methylation/">DNA Methylation Bayesian Structure Learning</a></h3>
+            <p class="card-metric">121 datasets · 15.87M structure scores · 461,271 window pairs</p>
+            <p>Scored all 25 three-node DAGs across CpG triplets, tested adjacent-window stability, and extended a birth–death methylation-class model to eight ordered states. The stationary derivation showed that exchangeability does not imply CpG independence and cannot by itself identify a sparse causal graph.</p>
+            <div class="research-tags"><span>Bayesian networks</span><span>Markov chains</span><span>Python</span></div>
+          </article>
+          <article class="research-card">
+            <div class="card-topline"><span class="eyebrow">Experimentation</span><span class="card-note">First-named inventor</span></div>
+            <h3><a href="./projects/ab-testing/">Small-Sample A/B Testing System</a></h3>
+            <p class="card-metric">Adaptive allocation · independent randomized validation</p>
+            <p>Designed a dual-stream framework for sparse and cold-start experiments, with confidence-aware shrinkage and historical-prior transfer.</p>
+            <div class="research-tags"><span>A/B testing</span><span>Statistical inference</span><span>Patent</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-track track-risk" aria-labelledby="track-risk-title">
+        <div class="track-heading">
+          <div><p class="track-label">Modeling for decisions</p><h3 id="track-risk-title">Predictive Modeling &amp; Risk Analytics</h3></div>
+          <p>Building, validating, and interpreting models for consequential healthcare and financial decisions.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="card-topline"><span class="eyebrow">Healthcare analytics</span><span class="card-note">Two competition awards</span></div>
+            <h3><a href="./projects/chronic-care/">Chronic Care Pathway Risk Modeling</a></h3>
+            <p class="card-metric">7.68M encounters · 65,705 pathways · PR-AUC 0.187</p>
+            <p>Reconstructed longitudinal care sequences and developed a temporally validated acute-event model with calibration, subgroup checks, and clinically interpretable pathway features.</p>
+            <div class="research-tags"><span>Longitudinal data</span><span>LightGBM</span><span>Calibration</span></div>
+          </article>
+          <article class="research-card">
+            <div class="card-topline"><span class="eyebrow">Financial risk</span><span class="card-note">Published paper</span></div>
+            <h3><a href="./projects/credit-risk/">Personal Credit Default Risk Modeling</a></h3>
+            <p class="card-metric">150,000 records · five models · ROC-AUC 0.8391</p>
+            <p>Completed a leakage-aware comparison under severe class imbalance and interpreted the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers.</p>
+            <div class="research-tags"><span>Imbalanced learning</span><span>Model comparison</span><span>Publication</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-track track-systems" aria-labelledby="track-systems-title">
+        <div class="track-heading">
+          <div><p class="track-label">From analysis to use</p><h3 id="track-systems-title">Applied AI &amp; Decision Systems</h3></div>
+          <p>Turning analytical logic into reviewable tools and guided workflows for real operating contexts.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="card-topline"><span class="eyebrow">Applied AI</span><span class="card-note">Beijing First Prize</span></div>
+            <h3><a href="./projects/xiangchan/">Xiangchan AI Operations Platform</a></h3>
+            <p class="card-metric">22 automated tests · five simulated product cases</p>
+            <p>Built a guided rural-product operations workflow that helps a single operator turn fragmented product facts into source-aware, reviewable materials, with risk checks, human confirmation, and offline fallback.</p>
+            <div class="research-tags"><span>Guided workflow</span><span>Traceability</span><span>Human review</span></div>
+          </article>
+          <article class="research-card">
+            <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>
+            <h3><a href="./projects/safetrace/">SafeTrace Asset Security</a></h3>
+            <p class="card-metric">Three application scenarios · Municipal-level Outstanding project · RMB 15,000 grant</p>
+            <p>Turned a tracking concept into an explainable sense–assess–respond prototype for e-bikes, luggage, and high-value assets.</p>
+            <div class="research-tags"><span>JavaScript</span><span>Geofencing</span><span>Decision support</span></div>
+          </article>
+        </div>
+      </section>
     </div>
   </div>
 </section>

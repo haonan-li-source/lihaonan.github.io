@@ -67,7 +67,7 @@ th { background: var(--paper-blue); }
 .section-white { background: var(--white); }
 .section-tint { background: var(--paper-blue); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .section-heading { display: grid; grid-template-columns: minmax(320px, .92fr) minmax(360px, .72fr); gap: 6rem; align-items: end; margin-bottom: 3.6rem; }
-.section-heading > *, .hero-shell > *, .research-grid > *, .experience-card > *, .recognition-content > * { min-width: 0; }
+.section-heading > *, .hero-shell > *, .track-heading > *, .research-grid > *, .experience-card > *, .recognition-content > * { min-width: 0; }
 .section-kicker, .eyebrow, .panel-label { color: var(--rust-700); font-size: .72rem; font-weight: 780; letter-spacing: .14em; text-transform: uppercase; }
 .section-heading p { max-width: 600px; margin: 0; color: var(--muted); }
 
@@ -107,10 +107,19 @@ th { background: var(--paper-blue); }
 
 #work.section-white { background: #f3f6f7; }
 .card-hint { margin: -1.6rem 0 2rem; color: var(--muted); font-size: .82rem; }
+.project-tracks { display: grid; gap: 4.2rem; }
+.project-track { --track-color: var(--teal-700); --track-soft: #eaf4f3; }
+.track-risk { --track-color: var(--rust-700); --track-soft: #f7ece9; }
+.track-systems { --track-color: #946d24; --track-soft: #f7f0e2; }
+.track-heading { display: grid; grid-template-columns: minmax(300px, .85fr) minmax(360px, 1fr); gap: 4rem; align-items: end; margin-bottom: 1.25rem; padding-bottom: 1.15rem; border-bottom: 2px solid var(--track-color); }
+.track-label { margin: 0 0 .45rem; color: var(--track-color); font-size: .7rem; font-weight: 780; letter-spacing: .13em; text-transform: uppercase; }
+.track-heading h3 { margin: 0; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+.track-heading > p { max-width: 600px; margin: 0; color: var(--muted); font-size: .9rem; }
 .research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .research-card { position: relative; display: flex; min-height: 350px; flex-direction: column; overflow: hidden; padding: 1.9rem; background: #fff; border: 1px solid #d5dfe3; border-top: 4px solid var(--teal-700); border-radius: 15px; box-shadow: 0 8px 26px rgba(9, 27, 40, .065); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
 .research-card:nth-child(3n+2) { border-top-color: var(--rust-700); }
 .research-card:nth-child(3n) { border-top-color: var(--gold-500); }
+.project-track .research-card { border-top-color: var(--track-color); }
 .research-card:hover { transform: translateY(-4px); border-color: #aebbc0; box-shadow: 0 18px 42px rgba(9, 27, 40, .12); }
 .research-card:focus-within { outline: 3px solid rgba(23, 103, 101, .24); outline-offset: 3px; }
 .card-topline { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
@@ -119,10 +128,12 @@ th { background: var(--paper-blue); }
 .research-card h3 a { color: var(--ink); text-decoration: none; }
 .research-card h3 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .research-card:hover h3 a { color: var(--rust-700); }
+.project-track .research-card:hover h3 a { color: var(--track-color); }
 .research-card > p:not(.eyebrow):not(.card-metric) { color: var(--muted); font-size: .91rem; }
 .card-metric { margin: 0 0 .85rem; color: var(--navy-800); font-size: .79rem; font-weight: 760; }
 .research-tags { display: flex; flex-wrap: wrap; gap: .42rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .68rem; font-weight: 720; letter-spacing: .025em; text-transform: uppercase; }
 .research-tags span { padding: .22rem .52rem; color: var(--teal-700); background: #eaf4f3; border: 1px solid #d2e7e4; border-radius: 999px; }
+.project-track .research-tags span { color: var(--track-color); background: var(--track-soft); border-color: transparent; }
 
 .experience-list { border-top: 2px solid var(--navy-900); }
 .experience-card { position: relative; display: grid; grid-template-columns: 100px minmax(0, 1fr) 150px; gap: 2rem; align-items: start; padding: 2rem 0; border-bottom: 1px solid #bdc8cd; }
@@ -259,6 +270,8 @@ th { background: var(--paper-blue); }
   .home-section { padding: 4.8rem 0; }
   .section-heading { margin-bottom: 2.6rem; }
   .section-heading h2 { font-size: 2.35rem; }
+  .project-tracks { gap: 3.3rem; }
+  .track-heading { grid-template-columns: 1fr; gap: .65rem; }
   .research-grid { grid-template-columns: 1fr; }
   .research-card { min-height: 0; padding: 1.45rem; }
   .card-topline { align-items: flex-start; flex-direction: column; gap: .3rem; }
