@@ -221,6 +221,7 @@ th { background: var(--paper-blue); }
 .project-figure figcaption { margin-top: .8rem; color: var(--muted); font-size: .86rem; line-height: 1.55; }
 .project-figure-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.25rem; margin: 2.8rem 0 3.5rem; align-items: start; }
 .project-figure-grid .project-figure { margin: 0; }
+.project-figure-grid-wide { grid-template-columns: 1fr; gap: 2rem; }
 .portfolio-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
 .portfolio-card { position: relative; min-height: 220px; padding: 1.5rem; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--navy-900); border-radius: 12px; }
 .portfolio-card h3 a { color: var(--ink); text-decoration: none; }
