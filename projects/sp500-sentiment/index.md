@@ -33,7 +33,7 @@ As evaluation lead, I connected classification metrics with economic backtests, 
 
 - Next-day positive-return share: 54.3%.
 - Best test balanced accuracy: 51.4%, from XGBoost with VADER features, still close to a chance-level benchmark.
-- A FinBERT-logistic strategy returned 13.12% in the test period versus 6.97% for buy-and-hold, but the advantage was sensitive to thresholds and market regime.
+- A FinBERT-logistic strategy returned 13.12% in the test period versus 6.97% for buy-and-hold. It was exposed on 64.8% of days, made 134 position changes, had a 15.2% maximum drawdown, and produced a reported Sharpe ratio of 0.453; the result remained sensitive to thresholds and market regime.
 - Best return-model RMSE was approximately 0.01193 versus 0.01197 for a historical-mean benchmark.
 
 ## Challenge and solution

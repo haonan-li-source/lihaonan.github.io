@@ -15,19 +15,19 @@ title: Huaneng Investment Management Internship
 
 The internship combined sector research and quantitative analysis for energy-related investment work. Assignments covered photovoltaics, grid-forming energy storage, humanoid robotics, organizational use of large language models, document retrieval, and A-share IPO pricing and return analysis.
 
-## My contribution
+## Three workstreams
 
-- Reviewed company disclosures and more than ten sell-side reports to build industry frameworks covering supply and demand, technology, cost, competition, and risk.
-- Built a photovoltaic supply-demand panel covering 13 regions and a comparison matrix for five representative companies.
-- Validated survey skip logic, recoded scale and multiple-choice responses, and grouped open-text themes for an internal LLM-adoption study. I used contingency tables, exploratory chi-square tests, and Cramér's V to examine the relationship between use frequency and perceived efficiency.
-- Identified result reliability, multimodal capability, and data recency as major adoption barriers, then translated use cases and reported pain points into a feature-priority matrix for internal intelligent-tool design.
-- Co-developed a locally deployed, source-traceable research assistant using Python, Haystack, Whisper, and Ollama for multi-format parsing, retrieval-based Q&A, meeting-note support, and research-draft assistance.
-- Built a dataset of 472 A-share IPOs across four boards and 31 industries.
-- Calculated opening, closing, VWAP, and allotment-adjusted returns, winsorized extreme values, compared boards with Kruskal-Wallis tests, and used robust regressions with year, board, and industry controls.
+### Sector and company research
 
-## Analytical findings
+I reviewed company disclosures and more than ten sell-side reports to organize evidence around supply and demand, technology, cost, competition, and risk. The resulting photovoltaic panel covered 13 regions, while a separate matrix compared five representative companies on a common set of operating and strategic dimensions. The objective was to turn narrative reports into comparable views that could support an investment discussion.
 
-The pooled Kruskal-Wallis comparison indicated differences across boards (`p = 0.005`), but the difference was no longer significant after controlling for year. In robust regressions with year, board, and industry controls, higher offer prices and allotment rates were associated with lower first-day VWAP returns (both `p < 0.01`). These results supported a more risk-aware interpretation of IPO subscription opportunities rather than treating raw board averages as stable effects.
+### Internal AI and retrieval workflow
+
+For an internal LLM-adoption study, I validated survey skip logic, recoded scale and multiple-choice responses, grouped open-text themes, and used contingency tables, exploratory chi-square tests, and Cramér's V to examine the relationship between use frequency and perceived efficiency. Result reliability, multimodal capability, and data recency emerged as recurring barriers. I translated those findings into a feature-priority matrix and co-developed a locally deployed research assistant using Python, Haystack, Whisper, and Ollama for multi-format parsing, source-traceable retrieval, meeting-note support, and research-draft assistance.
+
+### IPO pricing and first-day returns
+
+I built a dataset of 472 A-share IPOs across four boards and 31 industries, calculated opening, closing, VWAP, and allotment-adjusted returns, winsorized extreme values, and compared boards with Kruskal-Wallis tests and robust regressions. The pooled board comparison was significant (`p = 0.005`), but the difference was no longer significant after controlling for year. With year, board, and industry controls, higher offer prices and allotment rates were associated with lower first-day VWAP returns (both `p < 0.01`). The analysis therefore supported a risk-aware interpretation of IPO subscription opportunities rather than treating raw board averages as stable effects.
 
 ## Scale and outputs
 

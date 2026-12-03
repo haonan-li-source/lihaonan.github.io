@@ -28,10 +28,15 @@ Only 6.68% of records in the study were defaults, so accuracy alone could hide p
 
 ## Key results
 
-- Random forest achieved the highest ROC-AUC at 0.8391 and recall of 0.6858.
-- LightGBM achieved precision of 0.2685 and F1 of 0.3557.
-- LightGBM's F1 was approximately 54% higher than the logistic-regression result.
-- Revolving credit utilization, number of dependents, and prior delinquency behavior were among the most informative factors.
+| Model | Precision | Recall | F1 | ROC-AUC |
+|---|---:|---:|---:|---:|
+| Logistic regression | 0.1422 | 0.6165 | 0.2310 | 0.7372 |
+| Decision tree | 0.2382 | 0.5107 | 0.3249 | 0.7953 |
+| Random forest | 0.2184 | **0.6858** | 0.3312 | **0.8391** |
+| XGBoost | 0.2650 | 0.4863 | 0.3431 | 0.8182 |
+| LightGBM | **0.2685** | 0.5267 | **0.3557** | 0.8312 |
+
+Random forest achieved the strongest ROC-AUC and recall, while LightGBM achieved the best precision and F1. Revolving credit utilization, number of dependents, and prior delinquency behavior were among the most informative variables. These feature-importance results support interpretation of the fitted models, but they are not causal effects.
 
 ## Conclusion
 

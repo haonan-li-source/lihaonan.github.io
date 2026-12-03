@@ -9,7 +9,7 @@ title: Chronic Care Pathway Risk Modeling
 
 <div class="project-meta"><strong>Role:</strong> Project lead and chief data analyst &nbsp; · &nbsp; <strong>Scale:</strong> 7.68M encounters &nbsp; · &nbsp; <strong>Focus:</strong> longitudinal risk modeling</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling">View repository and award evidence</a></div>
+<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling">View repository</a><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling/blob/main/reports/statistical-modeling-competition-paper-zh-CN.docx">Read competition paper</a><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling/tree/main/reports">View reports and awards</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/chronic-care-clustering-summary.png" alt="Data preprocessing behavioral sequence encoding and four chronic care pathway clusters"><figcaption>The original DataFest phase encoded silence as a measurable care-pathway event and identified an acute unstable subgroup. The later statistical-modeling phase expanded the data integration and added prospective risk prediction and calibration.</figcaption></figure>
 
@@ -47,6 +47,10 @@ The analysis shows that a long care interruption can function as a risk signal r
 ## Challenge and solution
 
 Low prevalence and longitudinal records can produce optimistic evaluation. I used calendar-based validation, fitted preprocessing only on the training period, separated feature and outcome windows, and reported PR-AUC, Top-k capture, and calibration alongside ROC-AUC. Duplicate encounter keys were resolved before pathway construction so repeated rows would not distort utilization features.
+
+## Evidence and reproducibility boundary
+
+The repository preserves the submitted papers, presentation, award records, aggregate pathway figure, metric definitions, and data schema. The competition dataset is not redistributed, and the original end-to-end training pipeline is not present in the public archive. The reported model results should therefore be read as documented competition outcomes rather than as a fully rerunnable software release.
 
 ## Outputs
 

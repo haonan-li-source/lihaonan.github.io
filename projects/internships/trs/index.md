@@ -11,6 +11,11 @@ title: TRS Information Technology Internship
 
 <div class="project-actions"><a class="button" href="../">Browse all internship case studies</a></div>
 
+<div class="project-figure-grid">
+  <figure class="project-figure"><img src="../../../assets/images/trs-sales-overview-dashboard.png" alt="FineBI sales overview dashboard with regional product and trend analysis"><figcaption>Sales-overview view built during the internship project, combining headline indicators, regional distribution, trends, product rankings, and drill-down filters.</figcaption></figure>
+  <figure class="project-figure"><img src="../../../assets/images/trs-plan-attainment-dashboard.png" alt="FineBI plan attainment dashboard"><figcaption>Plan-attainment view comparing planned and actual sales across reporting units. The screenshots document the internship training project rather than a deployed company production system.</figcaption></figure>
+</div>
+
 ## Business context
 
 The project turned multi-table sales records into a consistent business-intelligence workflow. Transaction, product, regional, and target data were integrated so that performance could be reviewed through time, region, product, discount, ranking, and plan-completion views.

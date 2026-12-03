@@ -9,7 +9,9 @@ title: Small-Sample A/B Testing System
 
 <div class="project-meta"><strong>Role:</strong> Project lead and first-named inventor &nbsp; · &nbsp; <strong>Status:</strong> Published Chinese invention patent application</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system">View GitHub repository</a></div>
+<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system">View GitHub repository</a><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system/blob/main/docs/cnipa-publication-notice-zh-CN.png">View CNIPA notice</a></div>
+
+<figure class="project-figure"><img src="../../assets/images/ab-testing-system-architecture.svg" alt="Dual-path small-sample A/B testing architecture"><figcaption>The published design separates adaptive allocation from independent randomized validation, then updates future decisions through confidence-aware learning and historical knowledge transfer.</figcaption></figure>
 
 ## Problem
 
@@ -17,12 +19,14 @@ Adaptive allocation can direct more traffic toward promising variants, but the a
 
 ## System design
 
-- Divides traffic into a model-guided primary stream and an independent randomized validation stream.
-- Uses the primary stream to allocate traffic toward stable, promising variants.
-- Maintains parallel treatment-control estimates from the randomized stream.
-- Constructs confidence from effective sample size, historical effect variability, and early-trend stability.
-- Applies conservative shrinkage before low-confidence effects influence allocation.
-- Transfers priors from related historical experiments through a dynamic feature-association representation.
+| Module | Function |
+|---|---|
+| Allocation-decision generation | Produces a model-guided primary decision and an independent validation decision for each request. A short decision queue constrains local imbalance in the validation stream. |
+| Parallel analysis | Aggregates outcomes under both labels and calculates primary and baseline treatment-control differences in rolling windows and at experiment completion. |
+| Evaluation and learning | Uses sample size, historical variability, and early-trend stability to estimate confidence. Weak evidence decays weights toward zero before any directional reinforcement is allowed. |
+| Knowledge transfer | Maintains a dynamic feature-association graph so related historical experiments can initialize sparse or cold-start cases. |
+
+Requests are encoded through experiment type and metric, user and request context, and experiment stage. An adaptive exploration term gives less-learned or unstable feature patterns more room to explore.
 
 ## My contribution
 
@@ -31,6 +35,16 @@ I led the project and contributed to the system architecture, allocation logic, 
 ## Challenge and solution
 
 A fully randomized design preserves comparability but may learn slowly, while a purely adaptive design can blur whether observed differences come from the strategy or the allocation process. The dual-stream architecture assigns these responsibilities separately: adaptive learning in the primary stream and cleaner effect validation in the randomized stream.
+
+## Confidence-aware learning loop
+
+1. Compute the treatment-control difference under both allocation paths.
+2. Calibrate their agreement using current sample size, comparable historical variability, and the trend and volatility of recent windows.
+3. Shrink weights toward zero when confidence is below the conservative threshold.
+4. Reinforce a direction only when confidence and effect-size conditions are both met.
+5. Update the feature-association graph and deploy the new weights for subsequent requests.
+
+The ordering matters: uncertain evidence can weaken an existing preference, but it cannot immediately create a stronger one.
 
 ## Patent record
 
