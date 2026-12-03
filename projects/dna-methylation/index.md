@@ -11,6 +11,8 @@ title: DNA Methylation Bayesian Structure Learning
 
 <div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning">View GitHub repository</a></div>
 
+<figure class="project-figure"><img src="../../assets/images/dna-project-presentation-cover.jpg" alt="Project presentation cover combining DNA methylation, Bayesian networks, and stochastic dynamics"><figcaption>The original project presentation introduced the connection between DNA methylation, local structure learning, and stochastic dynamics.</figcaption></figure>
+
 <figure class="project-figure"><img src="../../assets/images/dna-weighted-compatibility.png" alt="Pair-weighted structural agreement for BIC AIC and BDeu"><figcaption>BDeu produced the highest pair-weighted structural agreement across adjacent CpG windows. The repository reports both pair-weighted and equal-weight dataset summaries.</figcaption></figure>
 
 ## Research question
@@ -19,7 +21,7 @@ DNA methylation measurements can be represented as local triplets of binary CpG 
 
 ## My contribution
 
-Under the supervision of Prof. Pearson Antony, I designed and implemented the complete workflow: data processing, quality control, exhaustive DAG scoring, adjacent-window comparison, methylation-state transition analysis, diagnostics, and visualization. I also developed an eight-state symbolic representation connecting category-level Markov dynamics with triplet joint distributions.
+Under the supervision of Prof. Pearson Antony, I designed and implemented the complete workflow: data processing, quality control, exhaustive DAG scoring, adjacent-window comparison, methylation-state transition analysis, diagnostics, and visualization. I also developed a symbolic eight-state extension that connects category-level Markov dynamics with the stationary joint distribution of one fixed triplet.
 
 ## Methods
 
@@ -28,7 +30,8 @@ Under the supervision of Prof. Pearson Antony, I designed and implemented the co
 - Exhaustively scored all 25 three-node DAGs with BIC, AIC, and BDeu.
 - Grouped structures by statistical equivalence and compared adjacent overlapping triplets.
 - Reported both pair-weighted agreement and equal-weight dataset averages.
-- Extended a birth–death Markov model defined over methylation-count classes to an eight-state symbolic system for ordered three-site patterns, then estimated empirical local transitions.
+- Expanded a methylation-class birth–death model to eight ordered states and derived its stationary joint distribution under a position-exchangeability assumption.
+- Separately estimated an empirical two-state transition summary from adjacent positions within observed triplets.
 
 ## Key results
 
@@ -41,9 +44,9 @@ Under the supervision of Prof. Pearson Antony, I designed and implemented the co
 
 <figure class="project-figure"><img src="../../assets/images/dna-bic-bdeu-scatter.png" alt="Dataset-level BIC and BDeu structural compatibility"><figcaption>Each point is one ENCODE dataset. Many points lie above the equality line, showing where BDeu produced higher adjacent-window compatibility than BIC while preserving cross-dataset heterogeneity.</figcaption></figure>
 
-## Local Markov-chain derivation
+## Empirical local two-state summary
 
-For each observed binary triplet state (a, b, c), I retained all eight ordered states and counted both adjacent transitions, a→b and b→c. Row-normalizing the four aggregate transition counts produced the empirical local matrix:
+The data contain eight possible ordered triplet configurations. For each observed configuration (a, b, c), I counted the two within-triplet transitions, a→b and b→c. Row-normalizing the four aggregate transition counts produced the empirical local two-state matrix:
 
 | From state | To 0 | To 1 |
 |---|---:|---:|
@@ -54,9 +57,17 @@ Solving π = πP gives π = (0.2098, 0.7902). Positive cross-state probabilities
 
 <figure class="project-figure"><img src="../../assets/images/dna-markov-transition-matrix.png" alt="Empirical local Markov transition matrices for all input triplets and retained triplets"><figcaption>The fitted local state process shows strong persistence in the methylated state. This is a descriptive estimate from adjacent positions within observed triplets, not proof that the entire genomic CpG sequence is a stationary first-order Markov chain.</figcaption></figure>
 
+## Symbolic one-triplet eight-state extension
+
+The theoretical model follows the same CpG triplet from time t to t+1. It groups the eight configurations into four methylation-count classes: MC0 = {000}, MC1 = {001, 010, 100}, MC2 = {011, 101, 110}, and MC3 = {111}. A single step can gain one methyl group, lose one methyl group, or remain in the same class.
+
+Under a position-exchangeability assumption, each class-level gain or loss probability is divided equally among eligible CpG positions. If (q0, q1, q2, q3) is the stationary distribution over the four classes, then the eight-state stationary probabilities are q0 for 000, q1/3 for each MC1 configuration, q2/3 for each MC2 configuration, and q3 for 111.
+
+This is a symbolic theoretical extension, not an eight-state numerical fit to the ENCODE data. The complete transition matrix and derivation are provided in the GitHub repository.
+
 ## Conclusion
 
-**Both weighting schemes indicate that adjacent windows usually retain compatible local dependence structures, with BDeu giving the highest agreement.** The theoretical extension from methylation-class birth–death dynamics to eight ordered states also shows that position exchangeability is not the same as CpG independence: without additional restrictions, the stationary joint distribution generally supports a complete three-node graph. The observed stability therefore supports local reproducibility, not a unique sparse causal network.
+**Both weighting schemes indicate that adjacent windows usually retain compatible local dependence structures, with BDeu giving the highest agreement.** The separate theoretical extension shows that position exchangeability is not the same as CpG independence. Without additional parameter restrictions, the stationary joint distribution generally supports a complete three-node graph. The observed stability therefore supports local reproducibility, not a unique sparse causal network.
 
 ## Challenge and solution
 

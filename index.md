@@ -65,7 +65,7 @@ description: A quantitative research portfolio using statistical modeling, machi
             <div class="card-topline"><span class="eyebrow">Computational biology</span><span class="card-note">Main researcher</span></div>
             <h3><a href="./projects/dna-methylation/">DNA Methylation Bayesian Structure Learning</a></h3>
             <p class="card-metric">121 datasets · 15.87M structure scores · 461,271 window pairs</p>
-            <p>Scored all 25 three-node DAGs across CpG triplets, tested adjacent-window stability, and extended a birth–death methylation-class model to eight ordered states. The stationary derivation showed that exchangeability does not imply CpG independence and cannot by itself identify a sparse causal graph.</p>
+            <p>Scored all 25 three-node DAGs across CpG triplets and tested adjacent-window stability. A separate symbolic analysis expanded a methylation-class birth–death model to eight ordered states and derived its stationary distribution under a position-exchangeability assumption.</p>
             <div class="research-tags"><span>Bayesian networks</span><span>Markov chains</span><span>Python</span></div>
           </article>
           <article class="research-card">

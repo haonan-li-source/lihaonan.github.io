@@ -54,7 +54,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
       <section class="project-track track-inference" aria-labelledby="zh-track-inference-title">
         <div class="track-heading"><div><p class="track-label">统计基础</p><h3 id="zh-track-inference-title">统计推断、实验与研究设计</h3></div><p>围绕结构、依赖关系、不确定性、研究设计与实验有效性，构建可检验、可辩护的分析方案。</p></div>
         <div class="research-grid">
-          <article class="research-card"><div class="card-topline"><span class="eyebrow">计算生物学</span><span class="card-note">主要研究者</span></div><h3><a href="../projects/dna-methylation/">DNA 甲基化贝叶斯结构学习</a></h3><p class="card-metric">121 个数据集 · 约 1,587 万次结构评分 · 461,271 对窗口</p><p>对全部 25 种三节点 DAG 评分并检验相邻窗口稳定性，同时将生灭过程扩展到八个有序甲基化状态。稳态分布推导表明，可交换性不等同于位点独立，也无法单独识别稀疏因果图。</p><div class="research-tags"><span>贝叶斯网络</span><span>马尔可夫链</span><span>Python</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">计算生物学</span><span class="card-note">主要研究者</span></div><h3><a href="../projects/dna-methylation/">DNA 甲基化贝叶斯结构学习</a></h3><p class="card-metric">121 个数据集 · 约 1,587 万次结构评分 · 461,271 对窗口</p><p>对全部 25 种三节点 DAG 评分并检验相邻窗口稳定性。另将甲基化类别生灭模型扩展为八个有序状态，并在位置可交换假设下推导其平稳分布。</p><div class="research-tags"><span>贝叶斯网络</span><span>马尔可夫链</span><span>Python</span></div></article>
           <article class="research-card"><div class="card-topline"><span class="eyebrow">实验系统</span><span class="card-note">第一发明人</span></div><h3><a href="../projects/ab-testing/">小样本 A/B 测试系统</a></h3><p class="card-metric">自适应分流 · 独立随机验证</p><p>面向小样本与冷启动实验设计双流框架，并引入置信度收缩和历史先验迁移。</p><div class="research-tags"><span>A/B 测试</span><span>统计推断</span><span>专利</span></div></article>
         </div>
       </section>
