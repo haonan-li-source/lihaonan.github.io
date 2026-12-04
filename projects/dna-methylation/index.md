@@ -60,7 +60,7 @@ Solving $\pi=\pi P$ gives $\pi=(0.2098,\ 0.7902)$. Positive cross-state probabil
 
 ## Symbolic one-triplet eight-state extension
 
-The theoretical model follows the same CpG triplet from time $t$ to $t+1$. It groups the eight configurations into four methylation-count classes: $MC_0=\{000\}$, $MC_1=\{001,010,100\}$, $MC_2=\{011,101,110\}$, and $MC_3=\{111\}$. A single step can gain one methyl group, lose one methyl group, or remain in the same class.
+The theoretical model follows the same CpG triplet from time $t$ to $t+1$. It groups the eight configurations into four methylation-count classes: $MC_0=\lbrace000\rbrace$, $MC_1=\lbrace001,010,100\rbrace$, $MC_2=\lbrace011,101,110\rbrace$, and $MC_3=\lbrace111\rbrace$. A single step can gain one methyl group, lose one methyl group, or remain in the same class.
 
 Under a position-exchangeability assumption, each class-level gain or loss probability is divided equally among eligible CpG positions. If $(q_0,q_1,q_2,q_3)$ is the stationary distribution over the four classes, then
 
