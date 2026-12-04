@@ -29,9 +29,9 @@ This CaRMA-inspired study examined whether the molecular identity of individual 
 
 After manual review and correction, spot identification agreed with visually verified fluorescence signals at approximately 90%–95%. The work produced corrected annotations, coordinate tables, comparison overlays, a standardized ROI-gene matrix, and an exploratory clustering workflow.
 
-## Research value and boundary
+## Research value and public scope
 
-The immediate result was a more reliable, traceable bridge between image-level signals and downstream cell-by-gene analysis. The clustering work was exploratory: bootstrap stability and permutation checks were used to distinguish repeatable expression patterns from sample-specific structure. Raw images, coordinate records, animal data, and unpublished biological findings remain non-public because release requires laboratory approval.
+The immediate result was a more reliable, traceable bridge between image-level signals and downstream cell-by-gene analysis. The clustering work was exploratory: bootstrap stability and permutation checks were used to distinguish repeatable expression patterns from sample-specific structure. The data owner currently keeps the raw images, coordinate records, animal data, and unpublished biological findings confidential, so this public case presents the workflow and aggregate outcomes only.
 
 ## Challenge and solution
 

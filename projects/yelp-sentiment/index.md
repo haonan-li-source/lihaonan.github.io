@@ -46,8 +46,8 @@ This was a two-person project completed collaboratively across data preparation,
 
 Review text and user identifiers are analytically useful but should not appear in public outputs. The workflow keeps both fields in memory for scoring and aggregation, then exports only summary statistics, anonymous clusters, metrics, and de-identified figures. Word clouds and quoted “top reviews” were excluded because they could reveal individual language.
 
-## Reproducibility boundary
+## Privacy and reproducibility
 
-The source CSV is not redistributed because it contains review text and user identifiers and remains subject to Yelp’s terms. The code and aggregate outputs are reproducible with the same 2,000-row course subset; a newly sampled Tucson subset may produce different counts and model results.
+The analysis uses a 2,000-row Tucson restaurant subset derived from the Yelp Open Dataset. The code reproduces the aggregate results with the same subset; a newly sampled Tucson dataset may produce different counts and model results. Public outputs contain only aggregate statistics and de-identified figures.
 
 <div class="tag-list"><span>Sentiment Analysis</span><span>VADER</span><span>TextBlob</span><span>Clustering</span><span>Privacy-aware Reporting</span></div>

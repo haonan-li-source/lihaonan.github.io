@@ -33,9 +33,9 @@ I built a dataset of 472 A-share IPOs across four boards and 31 industries, calc
 
 Three industry-research tracks, more than ten reports reviewed, a 13-region photovoltaic panel, a five-company matrix, a structured LLM-adoption analysis, a local retrieval prototype, and a 472-IPO analytical dataset.
 
-## Decision relevance and public boundary
+## Decision relevance
 
-The work translated heterogeneous research evidence into three decision formats: comparable sector and company views, prioritized requirements for an internal research tool, and a risk-aware IPO dataset for subscription analysis. Company reports, survey responses, meeting materials, recordings, licensed databases, and internal software packages are not public. This page reports the methods, scales, and decisions without reproducing those proprietary records.
+The work translated heterogeneous research evidence into three decision formats: comparable sector and company views, prioritized requirements for an internal research tool, and a risk-aware IPO dataset for subscription analysis. This case study summarizes the methods, analytical scale, and resulting decisions.
 
 ## Challenge and solution
 

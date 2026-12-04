@@ -48,9 +48,9 @@ The analysis shows that a long care interruption can function as a risk signal r
 
 Low prevalence and longitudinal records can produce optimistic evaluation. I used calendar-based validation, fitted preprocessing only on the training period, separated feature and outcome windows, and reported PR-AUC, Top-k capture, and calibration alongside ROC-AUC. Duplicate encounter keys were resolved before pathway construction so repeated rows would not distort utilization features.
 
-## Evidence and reproducibility boundary
+## Project evidence
 
-The repository preserves the submitted papers, presentation, award records, aggregate pathway figure, metric definitions, and data schema. The competition dataset is not redistributed, and the original end-to-end training pipeline is not present in the public archive. The reported model results should therefore be read as documented competition outcomes rather than as a fully rerunnable software release.
+The repository provides the submitted papers, presentation, award records, aggregate pathway figure, metric definitions, and a structured overview of the seven-table competition dataset.
 
 ## Outputs
 
