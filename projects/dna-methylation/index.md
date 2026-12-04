@@ -1,6 +1,7 @@
 ---
 layout: default
 title: DNA Methylation Bayesian Structure Learning
+math: true
 ---
 
 [← Portfolio](../../)
@@ -40,28 +41,38 @@ Under the supervision of Prof. Pearson Antony, I designed and implemented the co
 - Compared **461,271 overlapping-triplet pairs**.
 - Pair-weighted agreement reached **89.35% for BDeu**, 87.65% for BIC, and 85.26% for AIC.
 - The equal-weight dataset mean for BDeu was **87.60%**.
-- Estimated local persistence included **P(1→1) = 0.8369** and stationary methylated-state probability **π1 = 0.7902**.
+- Estimated local persistence included **$P(1\rightarrow1)=0.8369$** and stationary methylated-state probability **$\pi_1=0.7902$**.
 
 <figure class="project-figure"><img src="../../assets/images/dna-bic-bdeu-scatter.png" alt="Dataset-level BIC and BDeu structural compatibility"><figcaption>Each point is one ENCODE dataset. Many points lie above the equality line, showing where BDeu produced higher adjacent-window compatibility than BIC while preserving cross-dataset heterogeneity.</figcaption></figure>
 
 ## Empirical local two-state summary
 
-The data contain eight possible ordered triplet configurations. For each observed configuration (a, b, c), I counted the two within-triplet transitions, a→b and b→c. Row-normalizing the four aggregate transition counts produced the empirical local two-state matrix:
+The data contain eight possible ordered triplet configurations. For each observed configuration $(a,b,c)$, I counted the two within-triplet transitions, $a\rightarrow b$ and $b\rightarrow c$. Row-normalizing the four aggregate transition counts produced the empirical local two-state matrix:
 
 | From state | To 0 | To 1 |
 |---|---:|---:|
 | 0 | 0.3858 | 0.6142 |
 | 1 | 0.1631 | 0.8369 |
 
-Solving π = πP gives π = (0.2098, 0.7902). Positive cross-state probabilities make the fitted two-state chain irreducible, and positive self-transition probabilities make it aperiodic, so its stationary distribution is unique.
+Solving $\pi=\pi P$ gives $\pi=(0.2098,\ 0.7902)$. Positive cross-state probabilities make the fitted two-state chain irreducible, and positive self-transition probabilities make it aperiodic, so its stationary distribution is unique.
 
 <figure class="project-figure"><img src="../../assets/images/dna-markov-transition-matrix.png" alt="Empirical local Markov transition matrices for all input triplets and retained triplets"><figcaption>The fitted local state process shows strong persistence in the methylated state. This is a descriptive estimate from adjacent positions within observed triplets, not proof that the entire genomic CpG sequence is a stationary first-order Markov chain.</figcaption></figure>
 
 ## Symbolic one-triplet eight-state extension
 
-The theoretical model follows the same CpG triplet from time t to t+1. It groups the eight configurations into four methylation-count classes: MC0 = {000}, MC1 = {001, 010, 100}, MC2 = {011, 101, 110}, and MC3 = {111}. A single step can gain one methyl group, lose one methyl group, or remain in the same class.
+The theoretical model follows the same CpG triplet from time $t$ to $t+1$. It groups the eight configurations into four methylation-count classes: $MC_0=\{000\}$, $MC_1=\{001,010,100\}$, $MC_2=\{011,101,110\}$, and $MC_3=\{111\}$. A single step can gain one methyl group, lose one methyl group, or remain in the same class.
 
-Under a position-exchangeability assumption, each class-level gain or loss probability is divided equally among eligible CpG positions. If (q0, q1, q2, q3) is the stationary distribution over the four classes, then the eight-state stationary probabilities are q0 for 000, q1/3 for each MC1 configuration, q2/3 for each MC2 configuration, and q3 for 111.
+Under a position-exchangeability assumption, each class-level gain or loss probability is divided equally among eligible CpG positions. If $(q_0,q_1,q_2,q_3)$ is the stationary distribution over the four classes, then
+
+$$
+\pi_{000}=q_0,\qquad
+\pi_{001}=\pi_{010}=\pi_{100}=\frac{q_1}{3},
+$$
+
+$$
+\pi_{011}=\pi_{101}=\pi_{110}=\frac{q_2}{3},\qquad
+\pi_{111}=q_3.
+$$
 
 This is a symbolic theoretical extension, not an eight-state numerical fit to the ENCODE data. The complete transition matrix and derivation are provided in the GitHub repository.
 
