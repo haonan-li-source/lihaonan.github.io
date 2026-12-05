@@ -12,8 +12,28 @@ title: TRS Information Technology Internship
 <div class="project-actions"><a class="button" href="../">Browse all internship case studies</a></div>
 
 <div class="project-figure-grid project-figure-grid-wide">
-  <figure class="project-figure"><img src="../../../assets/images/trs-sales-overview-dashboard.png" alt="FineBI sales overview dashboard with regional product and trend analysis"><figcaption>Sales-overview view built during the internship project, combining headline indicators, regional distribution, trends, product rankings, and drill-down filters.</figcaption></figure>
-  <figure class="project-figure"><img src="../../../assets/images/trs-plan-attainment-dashboard.png" alt="FineBI plan attainment dashboard"><figcaption>Plan-attainment view comparing planned and actual sales across reporting units. The screenshots document the internship training project rather than a deployed company production system.</figcaption></figure>
+  <figure class="project-figure">
+    <img src="../../../assets/images/trs-sales-overview-dashboard.png" alt="FineBI sales overview with sales and discount metrics on the left, a regional map in the center, and rankings and breakdowns on the right">
+    <figcaption>
+      <strong>Sales overview</strong>
+      <ul>
+        <li><strong>Upper left:</strong> The time and region filters set the scope. The KPI cards show units sold and sales after discounts, alongside prior-period values. The discount panel compares sales figures before and after discounts.</li>
+        <li><strong>Center:</strong> The map shows the geographic breakdown. The national view shown here covers 137,913 units and approximately RMB 18.01 million in sales after discounts.</li>
+        <li><strong>Bottom and right:</strong> The line chart tracks performance over time, the bottom-center panel lists popular products, and the bar charts show more granular breakdowns. The ranking table lists retail value, sales after discounts, and units sold.</li>
+      </ul>
+    </figcaption>
+  </figure>
+  <figure class="project-figure">
+    <img src="../../../assets/images/trs-plan-attainment-dashboard.png" alt="FineBI target dashboard comparing planned and actual sales value and units sold, with a breakdown by reporting code">
+    <figcaption>
+      <strong>Sales against plan</strong>
+      <ul>
+        <li><strong>Top row:</strong> Actual sales of about RMB 6.47 million reached 90.19% of the RMB 7.17 million target.</li>
+        <li><strong>Second row:</strong> 51,809 units sold against a target of 45,316. The dashboard shows the ratio as 1.14, or approximately 114% of plan.</li>
+        <li><strong>Bottom chart:</strong> Blue bars show planned sales value, the teal line shows actual sales value, and the thin blue line shows actual divided by planned sales value for each reporting code. These views come from the internship training project.</li>
+      </ul>
+    </figcaption>
+  </figure>
 </div>
 
 ## Business context
