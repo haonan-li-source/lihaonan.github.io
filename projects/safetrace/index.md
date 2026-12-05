@@ -46,8 +46,10 @@ Open the static `index.html` file in a modern browser. No build step or external
 
 ## Project materials
 
-The original documents and certificate are in Chinese because SafeTrace was completed through a Chinese university entrepreneurship program. Public copies were reviewed for privacy before publication.
+The team submitted its original documents in Chinese through a university entrepreneurship program. English translations are available for international review.
 
+- [Business plan — English translation (PDF)](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/reports/safetrace-business-plan-en.pdf)
+- [Completion report excerpt — English translation (PDF)](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/reports/safetrace-completion-report-en-public-excerpt.pdf)
 - [Business plan — Chinese original, public copy](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/reports/safetrace-business-plan-zh-public.pdf)
 - [Completion report — Chinese original, public excerpt](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/reports/safetrace-completion-report-zh-public-excerpt.pdf)
 - [Official Outstanding-completion certificate — Chinese original](https://github.com/haonan-li-source/safetrace-asset-security-platform/blob/main/evidence/safetrace-outstanding-completion-certificate.pdf)

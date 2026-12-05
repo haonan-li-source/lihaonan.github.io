@@ -9,7 +9,7 @@ title: Chronic Care Pathway Risk Modeling
 
 <div class="project-meta"><strong>Role:</strong> Project lead and chief data analyst &nbsp; · &nbsp; <strong>Scale:</strong> 7.68M encounters &nbsp; · &nbsp; <strong>Focus:</strong> longitudinal risk modeling</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling">View repository</a><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling/blob/main/reports/statistical-modeling-competition-paper-zh-CN.pdf">Read competition paper</a><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling/tree/main/reports">View reports and awards</a></div>
+<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling">View repository</a><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling/blob/main/reports/statistical-modeling-competition-paper-en.pdf">Read paper in English</a><a class="button" href="https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling/tree/main/reports">View reports and awards</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/chronic-care-clustering-summary.png" alt="Data preprocessing behavioral sequence encoding and four chronic care pathway clusters"><figcaption>The original DataFest phase encoded silence as a measurable care-pathway event and identified an acute unstable subgroup. The later statistical-modeling phase expanded the data integration and added prospective risk prediction and calibration.</figcaption></figure>
 
@@ -50,7 +50,7 @@ Low prevalence and longitudinal records can produce optimistic evaluation. I use
 
 ## Project evidence
 
-The repository provides the submitted papers, presentation, award records, aggregate pathway figure, metric definitions, and a structured overview of the seven-table competition dataset.
+The statistical modeling paper was originally submitted in Chinese. The English translation is available above for international review. The repository also contains the original papers, presentation, award records, aggregate pathway figure, metric definitions, and an overview of the seven-table competition dataset.
 
 ## Outputs
 

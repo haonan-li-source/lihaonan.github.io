@@ -9,7 +9,7 @@ title: U.S. Inflation and Monetary Policy
 
 <div class="project-meta"><strong>Role:</strong> Independent course project &nbsp; · &nbsp; <strong>Sample:</strong> 298 monthly observations &nbsp; · &nbsp; <strong>Source:</strong> FRED</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/us-inflation-fred-analysis">View reproducible repository</a></div>
+<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/us-inflation-fred-analysis">View reproducible repository</a><a class="button" href="https://github.com/haonan-li-source/us-inflation-fred-analysis/blob/main/report/us-inflation-course-paper-en.pdf">Read paper in English</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/us-inflation-trend.png" alt="U.S. headline and core CPI inflation from 2001 to 2026"><figcaption>Headline inflation moved more sharply than core inflation, particularly around the pandemic-era shock. The repository regenerates this figure from the included FRED data.</figcaption></figure>
 
@@ -32,7 +32,7 @@ This study examines how U.S. inflation co-moves with monetary, labor-market, ene
 - Sum of three lagged-inflation coefficients: approximately 0.871, indicating strong persistence.
 - Lagged WTI year-over-year growth coefficient: approximately 0.005 with HAC standard error near 0.001.
 - Post-pandemic indicator coefficient: approximately 0.238.
-- Deliverables include a 16-page paper, two core Python scripts, a one-command runner, and nine traceable result tables.
+- Deliverables include the original 16-page Chinese course paper, an English translation for international review, two core Python scripts, a one-command runner, and nine traceable result tables.
 
 ## Conclusion
 
