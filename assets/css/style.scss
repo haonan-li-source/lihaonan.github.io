@@ -129,8 +129,6 @@ th { background: var(--paper-blue); }
 .research-card:hover h3 a { color: var(--rust-700); }
 .project-track .research-card:hover h3 a { color: var(--track-color); }
 .research-card > p:not(.eyebrow):not(.card-metric) { color: var(--muted); font-size: .91rem; }
-.card-demo-link { position: relative; z-index: 2; display: inline-flex; align-self: flex-start; align-items: center; min-height: 44px; margin: 0 0 .9rem; padding: .35rem .75rem; color: var(--teal-700); background: #fff; border: 1px solid currentColor; border-radius: 8px; font-size: .8rem; font-weight: 720; text-decoration: none; }
-.card-demo-link:hover, .card-demo-link:focus-visible { color: #fff; background: var(--teal-700); }
 .card-metric { margin: 0 0 .85rem; color: var(--navy-800); font-size: .79rem; font-weight: 760; }
 .research-tags { display: flex; flex-wrap: wrap; gap: .42rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .68rem; font-weight: 720; letter-spacing: .025em; text-transform: uppercase; }
 .research-tags span { padding: .22rem .52rem; color: var(--teal-700); background: #eaf4f3; border: 1px solid #d2e7e4; border-radius: 999px; }

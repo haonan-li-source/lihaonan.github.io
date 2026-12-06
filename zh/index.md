@@ -68,7 +68,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
       <section class="project-track track-systems" aria-labelledby="zh-track-systems-title">
         <div class="track-heading"><div><p class="track-label">从分析到使用</p><h3 id="zh-track-systems-title">决策分析与数据系统</h3></div><p>将分析逻辑转化为面向真实使用场景的可复核数据系统与引导式工作流程。</p></div>
         <div class="research-grid">
-          <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>开发并部署网页运营平台，让一个乡村经营者就能把零散产品信息整理成可复核的推广材料。流程保留来源、风险检查与人工确认。</p><a class="card-demo-link" href="https://fengsheng.onrender.com/">打开乡产 AI 在线演示</a><div class="research-tags"><span>引导式流程</span><span>来源追溯</span><span>人工复核</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>开发并部署网页运营平台，让一个乡村经营者就能把零散产品信息整理成可复核的推广材料。流程保留来源、风险检查与人工确认。</p><div class="research-tags"><span>引导式流程</span><span>来源追溯</span><span>人工复核</span></div></article>
           <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>构建了面向电动车、行李和高价值资产的可解释追踪与告警原型。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
         </div>
       </section>
@@ -80,7 +80,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
   <div class="section-shell">
     <div class="section-heading compact-heading"><div><p class="section-kicker">精选课程项目</p><h2>在真实数据上检验方法</h2></div><p>这些项目的入选依据是分析设计、可复现性与最终证据质量，而不是因为它们仅仅完成了课程要求。</p></div>
     <div class="course-grid">
-      <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。</p><a class="card-demo-link" href="{{ '/demos/sp500-sentiment/' | relative_url }}">打开交互看板</a><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
+      <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。</p><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
       <article class="course-card"><p class="eyebrow">计量经济学</p><h3><a href="../projects/us-inflation/">美国通胀与宏观因素</a></h3><p>通胀具有较强的持续性。不同模型设定下，WTI 油价增速与 CPI 通胀均呈正相关。</p><strong>298 个月度观测 · AR(3) · HAC 推断</strong></article>
       <article class="course-card"><p class="eyebrow">非参数统计</p><h3><a href="../projects/sleep-health/">睡眠、压力与生活方式</a></h3><p>样本中，睡眠时间较短的人往往压力较高（Spearman ρ = −0.811）。</p><strong>374 条记录 · 秩方法与精确方法</strong></article>
       <article class="course-card"><p class="eyebrow">客户分析</p><h3><a href="../projects/yelp-sentiment/">图森 Yelp 评论情绪分析</a></h3><p>根据评分、情绪和互动特征，在多次发表评论的用户中识别出四类匿名画像。</p><strong>2,000 条评论 · 4 个聚类</strong></article>
