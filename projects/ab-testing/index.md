@@ -9,7 +9,7 @@ title: Small-Sample A/B Testing System
 
 <div class="project-meta"><strong>Role:</strong> Project lead and first-named inventor &nbsp; · &nbsp; <strong>Status:</strong> Published Chinese invention patent application</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system">View GitHub repository</a><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system/blob/main/docs/cnipa-publication-notice-zh-CN.png">View CNIPA notice</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf' | relative_url }}">Read full specification (Chinese PDF)</a><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system">View GitHub repository</a><a class="button" href="https://github.com/haonan-li-source/small-sample-ab-testing-system/blob/main/docs/cnipa-publication-notice-zh-CN.png">View CNIPA notice</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/ab-testing-system-architecture.svg" alt="Dual-path small-sample A/B testing architecture"><figcaption>The published design separates adaptive allocation from independent randomized validation, then updates future decisions through confidence-aware learning and historical knowledge transfer.</figcaption></figure>
 
@@ -48,7 +48,7 @@ The ordering matters: uncertain evidence can weaken an existing preference, but 
 
 ## Patent record
 
-Chinese invention patent application `202511997982.0` lists Haonan Li as the first-named inventor and was published on April 3, 2026.
+Chinese invention patent application `202511997982.0` lists Haonan Li as the first-named inventor and was published on April 3, 2026. The 23-page Chinese technical manuscript linked above includes the abstract, claims, detailed description, equations, and drawings. The architecture figure presents the workflow in English.
 
 ## Current conclusion and validation status
 
