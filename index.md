@@ -14,7 +14,7 @@ description: A quantitative research portfolio using statistical modeling, machi
       <div class="hero-actions">
         <a class="button button-primary" href="#work">View selected work</a>
         <a class="button button-secondary" href="https://github.com/haonan-li-source">GitHub</a>
-        <a class="text-link" href="mailto:haonanli27@163.com">haonanli27@163.com</a>
+        <span class="hero-email">haonanli27@163.com</span>
       </div>
     </div>
     <aside class="academic-panel" aria-label="Academic profile">
@@ -65,7 +65,7 @@ description: A quantitative research portfolio using statistical modeling, machi
             <div class="card-topline"><span class="eyebrow">Computational biology</span><span class="card-note">Main researcher</span></div>
             <h3><a href="./projects/dna-methylation/">DNA Methylation Bayesian Structure Learning</a></h3>
             <p class="card-metric">121 datasets · 15.87M structure scores · 461,271 window pairs</p>
-            <p>Scored all 25 three-node DAGs across CpG triplets and tested adjacent-window stability. A separate symbolic analysis expanded a methylation-class birth–death model to eight ordered states and derived its stationary distribution under a position-exchangeability assumption.</p>
+            <p>BDeu gave the highest agreement between adjacent CpG windows, at 89.35% after weighting by window-pair count. I also derived the stationary distribution of an eight-state Markov model under position exchangeability.</p>
             <div class="research-tags"><span>Bayesian networks</span><span>Markov chains</span><span>Python</span></div>
           </article>
           <article class="research-card">
@@ -88,7 +88,7 @@ description: A quantitative research portfolio using statistical modeling, machi
             <div class="card-topline"><span class="eyebrow">Healthcare analytics</span><span class="card-note">Two competition awards</span></div>
             <h3><a href="./projects/chronic-care/">Chronic Care Pathway Risk Modeling</a></h3>
             <p class="card-metric">7.68M encounters · 65,705 pathways · PR-AUC 0.187</p>
-            <p>Reconstructed longitudinal care sequences and developed a temporally validated acute-event model with calibration, subgroup checks, and clinically interpretable pathway features.</p>
+            <p>Reconstructed longitudinal care pathways and evaluated a model for later acute events. Its PR-AUC was about 3.1 times the event-prevalence baseline.</p>
             <div class="research-tags"><span>Longitudinal data</span><span>LightGBM</span><span>Calibration</span></div>
           </article>
           <article class="research-card">
@@ -118,7 +118,7 @@ description: A quantitative research portfolio using statistical modeling, machi
             <div class="card-topline"><span class="eyebrow">Risk systems</span><span class="card-note">Outstanding completion</span></div>
             <h3><a href="./projects/safetrace/">SafeTrace Asset Security</a></h3>
             <p class="card-metric">Three application scenarios · Municipal-level Outstanding project · RMB 15,000 grant</p>
-            <p>Turned a tracking concept into an explainable sense–assess–respond prototype for e-bikes, luggage, and high-value assets.</p>
+            <p>Built an explainable tracking and alert prototype for e-bikes, luggage, and high-value assets. <a href="{{ '/demos/safetrace/' | relative_url }}">Try the simulated prototype</a></p>
             <div class="research-tags"><span>JavaScript</span><span>Geofencing</span><span>Decision support</span></div>
           </article>
         </div>
@@ -134,10 +134,10 @@ description: A quantitative research portfolio using statistical modeling, machi
       <p>Included selectively for analytical design, reproducibility, and the quality of the final evidence—not simply because they were course assignments.</p>
     </div>
     <div class="course-grid">
-      <article class="course-card"><p class="eyebrow">Financial NLP</p><h3><a href="./projects/sp500-sentiment/">Financial News Sentiment and the S&amp;P 500</a></h3><p>Time-aware prediction and backtest evaluation with threshold scans, transaction costs, market regimes, and return-model benchmarks.</p><strong>18,153 headlines · 3,506 trading days</strong></article>
-      <article class="course-card"><p class="eyebrow">Econometrics</p><h3><a href="./projects/us-inflation/">U.S. Inflation and Macroeconomic Factors</a></h3><p>A reproducible FRED time-series study with calendar-aware residual lags, diagnostics, post-pandemic analysis, and robustness specifications.</p><strong>298 months · AR(3) · HAC inference</strong></article>
-      <article class="course-card"><p class="eyebrow">Nonparametric statistics</p><h3><a href="./projects/sleep-health/">Sleep, Stress, and Lifestyle</a></h3><p>Rank, exact, post-hoc, density, and smoothing methods matched to ordinal, tied, and non-normal health data.</p><strong>374 records · rank and exact methods</strong></article>
-      <article class="course-card"><p class="eyebrow">Customer analytics</p><h3><a href="./projects/yelp-sentiment/">Tucson Yelp Sentiment Analysis</a></h3><p>Review sentiment and anonymous customer profiles analyzed while keeping raw text and identifiers out of public outputs.</p><strong>2,000 reviews · four clusters</strong></article>
+      <article class="course-card"><p class="eyebrow">Financial NLP</p><h3><a href="./projects/sp500-sentiment/">Financial News Sentiment and the S&amp;P 500</a></h3><p>The best next-day direction model reached 51.4% balanced accuracy, close to chance. <a href="{{ '/demos/sp500-sentiment/' | relative_url }}">Interactive dashboard</a></p><strong>18,153 headlines · 3,506 trading days</strong></article>
+      <article class="course-card"><p class="eyebrow">Econometrics</p><h3><a href="./projects/us-inflation/">U.S. Inflation and Macroeconomic Factors</a></h3><p>Inflation was persistent, and WTI oil-price growth remained positively associated with CPI inflation across model specifications.</p><strong>298 months · AR(3) · HAC inference</strong></article>
+      <article class="course-card"><p class="eyebrow">Nonparametric statistics</p><h3><a href="./projects/sleep-health/">Sleep, Stress, and Lifestyle</a></h3><p>Shorter sleep was associated with higher stress in this sample (Spearman ρ = −0.811).</p><strong>374 records · rank and exact methods</strong></article>
+      <article class="course-card"><p class="eyebrow">Customer analytics</p><h3><a href="./projects/yelp-sentiment/">Tucson Yelp Sentiment Analysis</a></h3><p>Identified four distinct profiles among repeat reviewers using ratings, sentiment, and engagement.</p><strong>2,000 reviews · four clusters</strong></article>
     </div>
   </div>
 </section>
@@ -212,6 +212,6 @@ description: A quantitative research portfolio using statistical modeling, machi
 <section class="contact-section">
   <div class="section-shell contact-panel">
     <div><p class="section-kicker">Evidence behind the work</p><h2>Open the case studies for methods, results, limitations, and public artifacts.</h2></div>
-    <div class="contact-actions"><a class="button button-primary" href="https://github.com/haonan-li-source">Open GitHub</a><a class="button button-secondary" href="mailto:haonanli27@163.com">Contact</a></div>
+    <div class="contact-actions"><a class="button button-primary" href="https://github.com/haonan-li-source">Open GitHub</a></div>
   </div>
 </section>

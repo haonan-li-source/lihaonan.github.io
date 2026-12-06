@@ -85,8 +85,7 @@ th { background: var(--paper-blue); }
 .button-primary:hover { color: #fff; background: var(--rust-700); border-color: var(--rust-700); }
 .button-secondary { color: #fff; background: transparent; border-color: rgba(255,255,255,.42); }
 .button-secondary:hover { color: #fff; border-color: #fff; }
-.text-link { margin-left: .35rem; color: rgba(255,255,255,.74); font-size: .84rem; }
-.text-link:hover { color: #fff; }
+.hero-email { margin-left: .35rem; color: rgba(255,255,255,.74); font-size: .84rem; }
 .academic-panel { overflow: hidden; color: var(--ink); background: #fff; border: 1px solid rgba(255,255,255,.3); border-top: 5px solid var(--gold-500); border-radius: 16px; box-shadow: 0 24px 58px rgba(0,0,0,.24), 16px 16px 0 rgba(23,103,101,.16); }
 .academic-panel .panel-label { margin: 0; padding: 1.2rem 1.5rem; color: var(--muted); border-bottom: 1px solid var(--line); }
 .academic-item { padding: 1.45rem 1.5rem; border-bottom: 1px solid var(--line); }
@@ -264,7 +263,7 @@ th { background: var(--paper-blue); }
   .hero-statement { font-size: 1.35rem; }
   .hero-actions { align-items: stretch; flex-direction: column; }
   .hero-actions .button { width: 100%; }
-  .text-link { margin: .45rem 0 0; text-align: center; }
+  .hero-email { margin: .45rem 0 0; text-align: center; }
   .academic-panel { box-shadow: 10px 10px 0 rgba(23,103,101,.2); }
   .proof-bar { margin-top: -32px; }
   .proof-shell { grid-template-columns: 1fr; }

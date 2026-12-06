@@ -9,7 +9,7 @@ title: U.S. Inflation and Monetary Policy
 
 <div class="project-meta"><strong>Role:</strong> Independent course project &nbsp; · &nbsp; <strong>Sample:</strong> 298 monthly observations &nbsp; · &nbsp; <strong>Source:</strong> FRED</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/us-inflation-fred-analysis">View reproducible repository</a><a class="button" href="{{ '/assets/papers/us-inflation-course-paper-en.pdf' | relative_url }}">Read paper in English</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/us-inflation-course-paper-en.pdf' | relative_url }}">Read paper in English</a><a class="button" href="{{ '/assets/papers/us-inflation-course-paper-zh-public.pdf' | relative_url }}">Chinese original</a><a class="button" href="https://github.com/haonan-li-source/us-inflation-fred-analysis">View repository</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/us-inflation-trend.png" alt="U.S. headline and core CPI inflation from 2001 to 2026"><figcaption>Headline inflation moved more sharply than core inflation, particularly around the pandemic-era shock. The repository regenerates this figure from the included FRED data.</figcaption></figure>
 

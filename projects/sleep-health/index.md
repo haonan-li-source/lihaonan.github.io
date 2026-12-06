@@ -9,7 +9,7 @@ title: Sleep, Stress, and Health
 
 <div class="project-meta"><strong>Format:</strong> Team course project &nbsp; · &nbsp; <strong>Sample:</strong> 374 records &nbsp; · &nbsp; <strong>Focus:</strong> distribution-free inference</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/nonparametric-sleep-health">View code, report, and slides</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/sleep-health-course-report.pdf' | relative_url }}">Read original course report</a><a class="button" href="https://github.com/haonan-li-source/nonparametric-sleep-health">View code and slides</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/sleep-stress-by-disorder.png" alt="Stress levels across sleep disorder categories"><figcaption>Stress distributions differed across participants with no diagnosed disorder, insomnia, and sleep apnea. The analysis uses rank-based inference and does not interpret the pattern as causal.</figcaption></figure>
 

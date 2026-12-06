@@ -14,7 +14,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
       <div class="hero-actions">
         <a class="button button-primary" href="#work">查看代表项目</a>
         <a class="button button-secondary" href="https://github.com/haonan-li-source">GitHub</a>
-        <a class="text-link" href="mailto:haonanli27@163.com">haonanli27@163.com</a>
+        <span class="hero-email">haonanli27@163.com</span>
       </div>
     </div>
     <aside class="academic-panel" aria-label="学业背景">
@@ -54,14 +54,14 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
       <section class="project-track track-inference" aria-labelledby="zh-track-inference-title">
         <div class="track-heading"><div><p class="track-label">统计基础</p><h3 id="zh-track-inference-title">统计推断、实验与研究设计</h3></div><p>围绕结构、依赖关系、不确定性、研究设计与实验有效性，构建可检验、可辩护的分析方案。</p></div>
         <div class="research-grid">
-          <article class="research-card"><div class="card-topline"><span class="eyebrow">计算生物学</span><span class="card-note">主要研究者</span></div><h3><a href="../projects/dna-methylation/">DNA 甲基化贝叶斯结构学习</a></h3><p class="card-metric">121 个数据集 · 约 1,587 万次结构评分 · 461,271 对窗口</p><p>对全部 25 种三节点 DAG 评分并检验相邻窗口稳定性。另将甲基化类别生灭模型扩展为八个有序状态，并在位置可交换假设下推导其平稳分布。</p><div class="research-tags"><span>贝叶斯网络</span><span>马尔可夫链</span><span>Python</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">计算生物学</span><span class="card-note">主要研究者</span></div><h3><a href="../projects/dna-methylation/">DNA 甲基化贝叶斯结构学习</a></h3><p class="card-metric">121 个数据集 · 约 1,587 万次结构评分 · 461,271 对窗口</p><p>BDeu 对相邻 CpG 窗口给出最高结构一致率，按窗口对数量加权为 89.35%。另在位置可交换假设下推导了八状态马尔可夫模型的平稳分布。</p><div class="research-tags"><span>贝叶斯网络</span><span>马尔可夫链</span><span>Python</span></div></article>
           <article class="research-card"><div class="card-topline"><span class="eyebrow">实验系统</span><span class="card-note">第一发明人</span></div><h3><a href="../projects/ab-testing/">小样本 A/B 测试系统</a></h3><p class="card-metric">自适应分流 · 独立随机验证</p><p>面向小样本与冷启动实验设计双流框架，并引入置信度收缩和历史先验迁移。</p><div class="research-tags"><span>A/B 测试</span><span>统计推断</span><span>专利</span></div></article>
         </div>
       </section>
       <section class="project-track track-risk" aria-labelledby="zh-track-risk-title">
         <div class="track-heading"><div><p class="track-label">面向决策的建模</p><h3 id="zh-track-risk-title">机器学习与预测分析</h3></div><p>面向医疗与金融决策，完成机器学习模型的构建、验证、校准、比较与结果解释。</p></div>
         <div class="research-grid">
-          <article class="research-card"><div class="card-topline"><span class="eyebrow">医疗分析</span><span class="card-note">两项竞赛奖项</span></div><h3><a href="../projects/chronic-care/">慢病诊疗路径风险建模</a></h3><p class="card-metric">768 万条就诊记录 · 65,705 条路径 · PR-AUC 0.187</p><p>重构纵向诊疗序列，建立经过时间验证的急性事件模型，并完成校准、亚组检查和诊疗路径特征解释。</p><div class="research-tags"><span>纵向数据</span><span>LightGBM</span><span>模型校准</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">医疗分析</span><span class="card-note">两项竞赛奖项</span></div><h3><a href="../projects/chronic-care/">慢病诊疗路径风险建模</a></h3><p class="card-metric">768 万条就诊记录 · 65,705 条路径 · PR-AUC 0.187</p><p>重构纵向诊疗路径并预测后续急性事件。模型的 PR-AUC 约为测试集中事件发生率基线的 3.1 倍。</p><div class="research-tags"><span>纵向数据</span><span>LightGBM</span><span>模型校准</span></div></article>
           <article class="research-card"><div class="card-topline"><span class="eyebrow">金融风险</span><span class="card-note">已发表论文</span></div><h3><a href="../projects/credit-risk/">个人信用违约风险建模</a></h3><p class="card-metric">约 15 万条记录 · 5 类模型 · ROC-AUC 0.8391</p><p>在严重类别不平衡下完成防止数据泄漏的统一比较，并讨论识别违约者与误判低风险借款人的实际取舍。</p><div class="research-tags"><span>不平衡学习</span><span>模型比较</span><span>论文发表</span></div></article>
         </div>
       </section>
@@ -69,7 +69,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
         <div class="track-heading"><div><p class="track-label">从分析到使用</p><h3 id="zh-track-systems-title">决策分析与数据系统</h3></div><p>将分析逻辑转化为面向真实使用场景的可复核数据系统与引导式工作流程。</p></div>
         <div class="research-grid">
           <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>开发并部署网页运营平台，让一个乡村经营者就能把零散产品信息整理成可复核的推广材料。流程保留来源、风险检查与人工确认。<a href="https://fengsheng.onrender.com/">在线演示</a></p><div class="research-tags"><span>引导式流程</span><span>来源追溯</span><span>人工复核</span></div></article>
-          <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>将定位器概念扩展为“感知—判断—响应”决策原型，用于电动车、行李和高价值资产场景。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>构建了面向电动车、行李和高价值资产的可解释追踪与告警原型。<a href="{{ '/demos/safetrace/' | relative_url }}">体验模拟原型</a></p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
         </div>
       </section>
     </div>
@@ -80,10 +80,10 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
   <div class="section-shell">
     <div class="section-heading compact-heading"><div><p class="section-kicker">精选课程项目</p><h2>在真实数据上检验方法</h2></div><p>这些项目的入选依据是分析设计、可复现性与最终证据质量，而不是因为它们仅仅完成了课程要求。</p></div>
     <div class="course-grid">
-      <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>在时间切分下进行预测与回测评估，系统考察阈值、交易成本、市场阶段与收益模型基准。</p><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
-      <article class="course-card"><p class="eyebrow">计量经济学</p><h3><a href="../projects/us-inflation/">美国通胀与宏观因素</a></h3><p>建立可复现的 FRED 时间序列研究，处理日历月份间隔并完成诊断、疫情后分析与稳健性检验。</p><strong>298 个月度观测 · AR(3) · HAC 推断</strong></article>
-      <article class="course-card"><p class="eyebrow">非参数统计</p><h3><a href="../projects/sleep-health/">睡眠、压力与生活方式</a></h3><p>针对有序、重复和非正态健康数据，匹配秩、精确、事后、密度与平滑方法。</p><strong>374 条记录 · 秩方法与精确方法</strong></article>
-      <article class="course-card"><p class="eyebrow">客户分析</p><h3><a href="../projects/yelp-sentiment/">图森 Yelp 评论情绪分析</a></h3><p>分析评论情绪和匿名客户画像，同时确保公开结果不包含原始文本和用户标识符。</p><strong>2,000 条评论 · 4 个聚类</strong></article>
+      <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。<a href="{{ '/demos/sp500-sentiment/' | relative_url }}">打开交互看板</a></p><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
+      <article class="course-card"><p class="eyebrow">计量经济学</p><h3><a href="../projects/us-inflation/">美国通胀与宏观因素</a></h3><p>通胀具有较强的持续性。不同模型设定下，WTI 油价增速与 CPI 通胀均呈正相关。</p><strong>298 个月度观测 · AR(3) · HAC 推断</strong></article>
+      <article class="course-card"><p class="eyebrow">非参数统计</p><h3><a href="../projects/sleep-health/">睡眠、压力与生活方式</a></h3><p>样本中，睡眠时间较短的人往往压力较高（Spearman ρ = −0.811）。</p><strong>374 条记录 · 秩方法与精确方法</strong></article>
+      <article class="course-card"><p class="eyebrow">客户分析</p><h3><a href="../projects/yelp-sentiment/">图森 Yelp 评论情绪分析</a></h3><p>根据评分、情绪和互动特征，在多次发表评论的用户中识别出四类匿名画像。</p><strong>2,000 条评论 · 4 个聚类</strong></article>
     </div>
   </div>
 </section>
@@ -123,4 +123,4 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
 
 <section class="home-section toolkit-section"><div class="section-shell toolkit-shell"><div><p class="section-kicker">工作工具</p><h2>根据问题选择方法，而不是反过来。</h2></div><div class="toolkit"><div class="tool-group"><strong>编程与数据</strong><span>Python · R · SQL · JavaScript · C++ · Linux · Docker · Node.js · NumPy · pandas · scikit-learn · LightGBM · SQLite</span></div><div class="tool-group"><strong>统计与评估</strong><span>贝叶斯网络 · 聚类 · 不平衡分类 · 实验设计 · 非参数推断 · 时间序列 · 概率校准 · Bootstrap · SHAP</span></div><div class="tool-group"><strong>研究与应用</strong><span>Napari · Fiji · Haystack · Ollama · SPSS · FineBI · Excel · Git · LaTeX</span></div></div></div></section>
 
-<section class="contact-section"><div class="section-shell contact-panel"><div><p class="section-kicker">工作背后的证据</p><h2>打开完整项目页，查看方法、结果、局限与公开材料。</h2></div><div class="contact-actions"><a class="button button-primary" href="https://github.com/haonan-li-source">打开 GitHub</a><a class="button button-secondary" href="mailto:haonanli27@163.com">联系我</a></div></div></section>
+<section class="contact-section"><div class="section-shell contact-panel"><div><p class="section-kicker">工作背后的证据</p><h2>打开完整项目页，查看方法、结果、局限与公开材料。</h2></div><div class="contact-actions"><a class="button button-primary" href="https://github.com/haonan-li-source">打开 GitHub</a></div></div></section>

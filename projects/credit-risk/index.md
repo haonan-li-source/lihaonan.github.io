@@ -9,7 +9,7 @@ title: Personal Credit Default Risk Modeling
 
 <div class="project-meta"><strong>Role:</strong> Independent researcher, sole author, and corresponding author &nbsp; · &nbsp; <strong>Scale:</strong> 150,000 records</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/personal-credit-default-risk-modeling">View GitHub repository</a><a class="button" href="https://doi.org/10.1051/itmconf/20258001016">Read published paper</a></div>
+<div class="project-actions"><a class="button" href="https://doi.org/10.1051/itmconf/20258001016">Read published paper</a><a class="button" href="https://github.com/haonan-li-source/personal-credit-default-risk-modeling">View GitHub repository</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/credit-risk-model-comparison.png" alt="Recall F1 and ROC-AUC for five credit-default models"><figcaption>Common-test-set results reported in Table 1 of the published paper. Accuracy is omitted from the figure because defaults represent only 6.68% of records.</figcaption></figure>
 

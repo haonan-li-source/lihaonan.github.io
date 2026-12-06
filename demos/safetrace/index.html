@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="SafeTrace simulated asset-security decision-support prototype" />
+  <title>SafeTrace Prototype</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">SafeTrace</a>
+    <nav aria-label="Primary navigation">
+      <a href="#prototype">Prototype</a>
+      <a href="#scope">Scope</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="intro">
+      <p class="eyebrow">Asset security decision support</p>
+      <h1>Turn simulated tracking events into clear response steps.</h1>
+      <p class="lede">
+        This prototype explores route replay, geofence and SOS events, device health,
+        and context-aware response guidance for three asset types.
+      </p>
+      <p class="notice">All locations, events, readings, and recommendations shown below are simulated.</p>
+    </section>
+
+    <section id="prototype" class="workspace" aria-labelledby="prototype-title">
+      <div class="workspace-heading">
+        <div>
+          <p class="eyebrow">Interactive prototype</p>
+          <h2 id="prototype-title">Scenario console</h2>
+        </div>
+        <div class="scenario-tabs" role="group" aria-label="Choose an asset scenario">
+          <button class="scenario-tab active" data-scenario="bike" type="button">E-bike</button>
+          <button class="scenario-tab" data-scenario="luggage" type="button">Luggage</button>
+          <button class="scenario-tab" data-scenario="asset" type="button">Equipment</button>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="map-card">
+          <div class="map-status">
+            <span id="mapTag">Campus geofence</span>
+            <strong id="mapAlert">Monitoring normally</strong>
+          </div>
+          <svg class="route-map" viewBox="0 0 360 250" role="img" aria-label="Simulated asset route">
+            <defs>
+              <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9e3ea" stroke-width="1" />
+              </pattern>
+            </defs>
+            <rect width="360" height="250" rx="18" fill="url(#grid)" />
+            <path d="M22 72 H338 M82 20 V230 M218 20 V230" class="map-road" />
+            <circle id="geofenceRing" cx="205" cy="122" r="54" class="geofence-ring" />
+            <text x="205" y="126" class="geofence-label" text-anchor="middle">GEOFENCE</text>
+            <path id="routePath" d="" class="route-line" />
+            <circle id="movingDot" cx="56" cy="204" r="7" class="moving-dot" />
+          </svg>
+          <div class="actions">
+            <button id="replayRoute" type="button">Replay route</button>
+            <button id="triggerFence" class="secondary" type="button">Simulate geofence event</button>
+            <button id="triggerSos" class="danger" type="button">Simulate SOS</button>
+          </div>
+        </article>
+
+        <aside class="status-card" aria-label="Device status">
+          <p class="eyebrow">Device</p>
+          <h3 id="deviceName">E-bike tracker A1</h3>
+          <dl>
+            <div><dt>Battery</dt><dd id="batteryValue">76%</dd></div>
+            <div><dt>Status</dt><dd id="deviceStatus">Online</dd></div>
+            <div><dt>Signal</dt><dd id="signalValue">Stable</dd></div>
+          </dl>
+          <p class="eyebrow log-label">Event log</p>
+          <ol id="eventLog" class="event-log"></ol>
+        </aside>
+      </div>
+
+      <article class="scenario-detail">
+        <p id="scenarioMode" class="eyebrow">Campus vehicle protection</p>
+        <h3 id="scenarioTitle">E-bike protection scenario</h3>
+        <p id="scenarioSummary"></p>
+        <ul id="scenarioPoints"></ul>
+      </article>
+    </section>
+
+    <section id="scope" class="scope">
+      <p class="eyebrow">Prototype scope</p>
+      <h2>What this demonstration does and does not represent</h2>
+      <div class="scope-grid">
+        <article>
+          <h3>Included</h3>
+          <p>Scenario switching, route animation, event simulation, device status, and structured response logs.</p>
+        </article>
+        <article>
+          <h3>Not included</h3>
+          <p>Live GPS or BeiDou hardware, production alerts, customer data, payment services, or commercial deployment.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>SafeTrace student prototype · simulated data only</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

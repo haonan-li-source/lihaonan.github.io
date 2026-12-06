@@ -9,7 +9,7 @@ title: Financial News Sentiment and the S&P 500
 
 <div class="project-meta"><strong>Role:</strong> Evaluation lead in a five-person capstone &nbsp; · &nbsp; <strong>Period:</strong> 2008–2024 &nbsp; · &nbsp; <strong>Focus:</strong> time-aware validation</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/sp500-news-sentiment">View repository and report</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/sp500-capstone-report.pdf' | relative_url }}">Read capstone report</a><a class="button" href="{{ '/demos/sp500-sentiment/' | relative_url }}">Open interactive dashboard</a><a class="button" href="https://github.com/haonan-li-source/sp500-news-sentiment">View repository</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/sp500-sentiment-summary.png" alt="Financial news sentiment analysis and backtest summary"><figcaption>Summary of sentiment methods, out-of-sample classification, regime analysis, and backtest checks. The complete repository separates predictive evidence from trading-performance interpretation.</figcaption></figure>
 
