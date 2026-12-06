@@ -9,7 +9,7 @@ title: Xiangchan AI Operations Platform
 
 <div class="project-meta"><strong>Role:</strong> Project lead and full-stack developer &nbsp; · &nbsp; <strong>Recognition:</strong> “Challenge Cup” Entrepreneurship Competition · Beijing First Prize</div>
 
-<div class="project-actions"><a class="button" href="https://fengsheng.onrender.com/">Open live demo</a><a class="button" href="https://github.com/haonan-li-source/xiangchan-ai-operations-platform">View code and documentation</a></div>
+<div class="project-actions"><a class="button" href="https://fengsheng.onrender.com/">Open Xiangchan AI demo</a><a class="button" href="https://github.com/haonan-li-source/xiangchan-ai-operations-platform">View code and documentation</a></div>
 
 The demo uses the original Chinese interface. The [English interface guide](https://github.com/haonan-li-source/xiangchan-ai-operations-platform/blob/main/docs/interface-guide.md) explains how to navigate the workflow.
 
