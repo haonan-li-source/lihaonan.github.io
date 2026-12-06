@@ -80,7 +80,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
   <div class="section-shell">
     <div class="section-heading compact-heading"><div><p class="section-kicker">精选课程项目</p><h2>在真实数据上检验方法</h2></div><p>这些项目的入选依据是分析设计、可复现性与最终证据质量，而不是因为它们仅仅完成了课程要求。</p></div>
     <div class="course-grid">
-      <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。</p><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
+      <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。</p><a class="course-demo-link" href="{{ '/demos/sp500-sentiment/' | relative_url }}">打开交互看板</a><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
       <article class="course-card"><p class="eyebrow">计量经济学</p><h3><a href="../projects/us-inflation/">美国通胀与宏观因素</a></h3><p>通胀具有较强的持续性。不同模型设定下，WTI 油价增速与 CPI 通胀均呈正相关。</p><strong>298 个月度观测 · AR(3) · HAC 推断</strong></article>
       <article class="course-card"><p class="eyebrow">非参数统计</p><h3><a href="../projects/sleep-health/">睡眠、压力与生活方式</a></h3><p>样本中，睡眠时间较短的人往往压力较高（Spearman ρ = −0.811）。</p><strong>374 条记录 · 秩方法与精确方法</strong></article>
       <article class="course-card"><p class="eyebrow">客户分析</p><h3><a href="../projects/yelp-sentiment/">图森 Yelp 评论情绪分析</a></h3><p>根据评分、情绪和互动特征，在多次发表评论的用户中识别出四类匿名画像。</p><strong>2,000 条评论 · 4 个聚类</strong></article>

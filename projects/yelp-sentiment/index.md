@@ -10,7 +10,7 @@ description: Review-level sentiment analysis and anonymous customer profiling on
 
 <div class="project-meta"><strong>Format:</strong> Two-person course consulting project &nbsp; · &nbsp; <strong>Sample:</strong> 2,000 reviews &nbsp; · &nbsp; <strong>Focus:</strong> text analysis and privacy-aware reporting</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis">View GitHub repository</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/tucson-yelp-course-poster.pdf' | relative_url }}">Read the course poster</a><a class="button" href="https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis">View GitHub repository</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/yelp-customer-clusters.png" alt="Anonymous Tucson Yelp customer clusters"><figcaption>Four anonymous customer profiles based on rating, sentiment, and engagement measures. Raw review text and user identifiers are excluded from public outputs.</figcaption></figure>
 

@@ -159,6 +159,8 @@ th { background: var(--paper-blue); }
 .course-card h3 a::after { content: ""; position: absolute; inset: 0; }
 .course-card:hover h3 a { color: var(--rust-700); }
 .course-card > p:not(.eyebrow) { color: var(--muted); font-size: .92rem; }
+.course-demo-link { position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .75rem; color: var(--teal-700); background: #fff; border: 1px solid currentColor; border-radius: 8px; font-size: .8rem; font-weight: 720; text-decoration: none; }
+.course-demo-link:hover, .course-demo-link:focus-visible { color: #fff; background: var(--teal-700); }
 .course-card > strong { position: absolute; right: 2rem; bottom: 1.9rem; left: 2rem; color: var(--teal-700); font-size: .76rem; }
 
 .recognition-section { color: rgba(255,255,255,.76); background: var(--navy-900); }
