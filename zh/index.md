@@ -69,7 +69,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
         <div class="track-heading"><div><p class="track-label">从分析到使用</p><h3 id="zh-track-systems-title">决策分析与数据系统</h3></div><p>将分析逻辑转化为面向真实使用场景的可复核数据系统与引导式工作流程。</p></div>
         <div class="research-grid">
           <article class="research-card"><div class="card-topline"><span class="eyebrow">应用型 AI</span><span class="card-note">北京市一等奖</span></div><h3><a href="../projects/xiangchan/">乡产 AI 运营平台</a></h3><p class="card-metric">22 项自动化测试 · 5 个模拟产品案例</p><p>开发并部署网页运营平台，让一个乡村经营者就能把零散产品信息整理成可复核的推广材料。流程保留来源、风险检查与人工确认。</p><a class="card-demo-link" href="https://fengsheng.onrender.com/">打开乡产 AI 在线演示</a><div class="research-tags"><span>引导式流程</span><span>来源追溯</span><span>人工复核</span></div></article>
-          <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>构建了面向电动车、行李和高价值资产的可解释追踪与告警原型。</p><a class="card-demo-link" href="{{ '/demos/safetrace/' | relative_url }}">体验模拟原型</a><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
+          <article class="research-card"><div class="card-topline"><span class="eyebrow">风险系统</span><span class="card-note">优秀结项</span></div><h3><a href="../projects/safetrace/">SafeTrace 资产安全系统</a></h3><p class="card-metric">三类应用场景 · 市级优秀项目 · 15,000 元资助</p><p>构建了面向电动车、行李和高价值资产的可解释追踪与告警原型。</p><div class="research-tags"><span>JavaScript</span><span>电子围栏</span><span>决策支持</span></div></article>
         </div>
       </section>
     </div>

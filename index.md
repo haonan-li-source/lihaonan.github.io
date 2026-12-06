@@ -120,7 +120,6 @@ description: A quantitative research portfolio using statistical modeling, machi
             <h3><a href="./projects/safetrace/">SafeTrace Asset Security</a></h3>
             <p class="card-metric">Three application scenarios · Municipal-level Outstanding project · RMB 15,000 grant</p>
             <p>Built an explainable tracking and alert prototype for e-bikes, luggage, and high-value assets.</p>
-            <a class="card-demo-link" href="{{ '/demos/safetrace/' | relative_url }}">Try the simulated prototype</a>
             <div class="research-tags"><span>JavaScript</span><span>Geofencing</span><span>Decision support</span></div>
           </article>
         </div>
