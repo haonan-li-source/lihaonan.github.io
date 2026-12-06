@@ -111,7 +111,7 @@ description: A quantitative research portfolio using statistical modeling, machi
             <div class="card-topline"><span class="eyebrow">Applied AI</span><span class="card-note">Beijing First Prize</span></div>
             <h3><a href="./projects/xiangchan/">Xiangchan AI Operations Platform</a></h3>
             <p class="card-metric">22 automated tests · five simulated product cases</p>
-            <p>Built a guided rural-product operations workflow that helps a single operator turn fragmented product facts into source-aware, reviewable materials, with risk checks, human confirmation, and offline fallback.</p>
+            <p>Built and deployed a web platform that helps one rural entrepreneur turn product facts into reviewable marketing materials, with source records, risk checks, and human confirmation. <a href="https://fengsheng.onrender.com/">Live demo</a></p>
             <div class="research-tags"><span>Guided workflow</span><span>Traceability</span><span>Human review</span></div>
           </article>
           <article class="research-card">

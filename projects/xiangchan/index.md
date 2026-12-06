@@ -9,9 +9,11 @@ title: Xiangchan AI Operations Platform
 
 <div class="project-meta"><strong>Role:</strong> Project lead and full-stack developer &nbsp; · &nbsp; <strong>Recognition:</strong> “Challenge Cup” Entrepreneurship Competition · Beijing First Prize</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/xiangchan-ai-operations-platform">View code and documentation</a></div>
+<div class="project-actions"><a class="button" href="https://fengsheng.onrender.com/">Open live demo</a><a class="button" href="https://github.com/haonan-li-source/xiangchan-ai-operations-platform">View code and documentation</a></div>
 
-<figure class="project-figure"><img src="../../assets/images/xiangchan-prototype.png" alt="Xiangchan AI operations platform local prototype"><figcaption>The local prototype organizes product intake, generation status, source evidence, review, and export as a traceable operating workflow.</figcaption></figure>
+The demo uses the original Chinese interface. The [English interface guide](https://github.com/haonan-li-source/xiangchan-ai-operations-platform/blob/main/docs/interface-guide.md) explains how to navigate the workflow.
+
+<figure class="project-figure"><img src="../../assets/images/xiangchan-prototype.png" alt="Xiangchan AI Operations Platform interface"><figcaption>The web interface brings product intake, draft generation, source records, human review, and export into one workflow.</figcaption></figure>
 
 ## Problem
 
@@ -19,7 +21,7 @@ Cooperatives, family farms, and rural businesses often lack a stable e-commerce 
 
 ## What I built
 
-- A Node.js service and dependency-light browser interface.
+- A deployed Node.js web application with a dependency-light browser interface.
 - Structured product intake with assisted natural-language parsing.
 - Optional DeepSeek and Tavily integration for semantic completion and public-reference retrieval.
 - Field-level source, completeness, confidence, and human-confirmation records.
@@ -31,7 +33,7 @@ Cooperatives, family farms, and rural businesses often lack a stable e-commerce 
 
 ## Engineering and testing
 
-The curated release contains **22 automated tests** covering API configuration, intake parsing, generation, retries, offline fallback, risk handling, and source constraints. API keys remain outside version control; the full demonstration can run without them through the local workflow.
+The GitHub release contains **22 automated tests** covering API configuration, intake parsing, generation, retries, offline fallback, risk handling, and source constraints. The app can also run locally with its rule-based fallback when external services are unavailable.
 
 The project received **First Prize** in the “Qingzhi Future” special track of the “Qingchuang Beijing” 2026 “Challenge Cup” Beijing College Student Entrepreneurship Plan Competition.
 
