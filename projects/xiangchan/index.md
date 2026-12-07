@@ -45,14 +45,8 @@ Five simulated agricultural-product cases exercised the complete intake-to-expor
 
 External models may time out, return incomplete JSON, or generate risky wording. I combined retry and provider-switching logic with local fallbacks, secondary content cleaning, confidence indicators, and explicit human confirmation. This keeps the workflow usable while making uncertain fields visible before export.
 
-## Run locally
+## Try it online
 
-```bash
-npm install
-npm test
-npm start
-```
-
-Open `http://127.0.0.1:4173`.
+[Open the Xiangchan AI website](https://fengsheng.onrender.com/).
 
 <div class="tag-list"><span>One Person Company</span><span>AI Workflow</span><span>Node.js</span><span>Rural E-commerce</span><span>Human in the Loop</span></div>
