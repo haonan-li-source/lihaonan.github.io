@@ -37,9 +37,9 @@ The GitHub release contains **22 automated tests** covering API configuration, i
 
 The project received **First Prize** in the “Qingzhi Future” special track of the “Qingchuang Beijing” 2026 “Challenge Cup” Beijing College Student Entrepreneurship Plan Competition.
 
-## Evaluation and conclusion
+## Workflow validation
 
-Five simulated agricultural-product cases exercised the complete intake-to-export workflow, and **all 22 release tests passed**. Processing time, output completeness, and revision counts are defined as measures for a future comparative pilot; the current archive does not claim a numerical advantage over manual work. The present evidence supports workflow completeness, traceability, and failure handling, while time savings, ease of use for real operators, sales uplift, and adoption require a field pilot with consented users.
+We tested the full workflow, from product intake to export, using five simulated agricultural product cases. The platform drafts promotional materials for each channel and records sources for the operator to review. All 22 automated tests passed.
 
 ## Challenge and solution
 
