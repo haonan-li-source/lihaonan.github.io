@@ -30,9 +30,9 @@ Asset-tracking products often stop at showing a location. SafeTrace explores the
 
 I led the technical work and contributed across product planning, prototype architecture, scenario design, rule logic, feasibility analysis, validation, and final materials. I developed and maintained the JavaScript prototype, including webpage interaction, route replay, geofence and SOS events, device-status views, structured logs, and explainable response prompts. Schedule and financial coordination were shared within the team.
 
-## Result and validation boundary
+## Scenario testing
 
-Three simulated scenarios verified that the prototype could carry an event from sensing through risk explanation to a recommended response. This demonstrates a complete decision-support workflow rather than a location-only mock-up. It does not establish real-world detection accuracy, hardware reliability, loss reduction, or user adoption because no live assets or customers were used.
+We tested the full workflow from event sensing to risk assessment and response recommendations in three simulated scenarios: an electric bicycle, luggage, and a high-value asset. The prototype shows the risk level, the reasons for it, and the recommended action.
 
 The project also received an **RMB 15,000 university entrepreneurship grant**, supporting its progression from an initial tracker concept to a documented interactive prototype.
 
