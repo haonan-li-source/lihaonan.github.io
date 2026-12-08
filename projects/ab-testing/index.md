@@ -50,9 +50,9 @@ The ordering matters: uncertain evidence can weaken an existing preference, but 
 
 Chinese invention patent application `202511997982.0` lists Haonan Li as the first-named inventor and was published on April 3, 2026. The full English translation above includes the abstract, all ten claims, the detailed description, the original equations, and English versions of the drawings. The Chinese manuscript is the reference text.
 
-## Current conclusion and validation status
+## Design contribution
 
-The contribution at this stage is the separation of adaptive learning from randomized effect validation, with confidence-aware shrinkage limiting the influence of weak early signals. The public patent record establishes the design, not performance. A future simulation study should compare power, bias, regret, and stability against fixed randomization and single-stream adaptive baselines across sparse and cold-start settings.
+I led the design of an A/B testing framework for small-sample and cold-start experiments. It uses one traffic stream for adaptive allocation and a separate randomized stream to estimate effects. Confidence-based shrinkage limits how much weak early evidence can influence allocation. I am the first-named inventor on the published Chinese invention patent application.
 
 ## Outputs
 
