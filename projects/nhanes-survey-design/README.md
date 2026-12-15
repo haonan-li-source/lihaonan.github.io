@@ -8,13 +8,15 @@ Team course project · Survey Data Analysis · 5,520 adult BMI observations in t
 
 Used stratification, clustering, and examination weights to estimate mean adult BMI and its design-based uncertainty.
 
+## Project at a glance
+
+We used the public 2013–2014 National Health and Nutrition Examination Survey to estimate average adult BMI and the uncertainty around that estimate. The data come from a survey with stratification, clustering, and unequal selection probabilities. A plain sample average and a conventional standard error would answer a simpler question that ignores those design choices.
+
+The course report explored weighted summaries, nonresponse, subgroup estimation, and survey regression. The analysis shown below revisits the BMI question with examination weights and a script that reproduces the overall result and the age-group estimates.
+
 ![Weighted mean BMI with design-based confidence interval](../../assets/images/nhanes-survey-design.png)
 
 *Portfolio reanalysis of adult BMI, using examination weights and Taylor-linearized variance. Error bar shows the 95% design-based confidence interval.*
-
-## Why the survey design matters
-
-NHANES uses unequal selection probabilities, clustering, and stratification. The team course report used weighted summaries, nonresponse analysis, domain estimates, and survey regression to study how that design changes the analysis. The portfolio reanalysis isolates one question: estimating mean adult BMI from the 2013–2014 public files.
 
 ## Estimating BMI and its sampling uncertainty
 
@@ -29,6 +31,12 @@ Taylor linearization expresses sampling uncertainty through each observation’s
 | Design-based standard error | 0.17 kg/m² |
 | 95% confidence interval | 28.79–29.53 kg/m² |
 
+## Why the weight and the variance calculation both matter
+
+The examination weight determines how much each measured respondent contributes to the population mean. A respondent sampled with a different probability can represent a different number of people in the population. The weighted mean is therefore computed as the sum of weighted BMI values divided by the sum of the weights in the analysis domain.
+
+Weights address the mean. The sampling units and strata address the precision. People measured inside the same primary sampling unit do not supply the same amount of independent information as people sampled separately. We compute the uncertainty by summing linearized contributions within units and comparing those sums inside each stratum. Keeping the full design when filtering to an age group preserves the correct variance structure for that domain.
+
 ## A worked domain comparison
 
 We repeated the estimate within three adult age groups using the same weights and variance method. The weighted mean was **28.62** at ages 20–39, **29.67** at ages 40–59, and **29.18** at ages 60 and above. The point estimates and intervals tell different parts of the story. The middle age group had the highest estimated mean, and the intervals show how much uncertainty remains around each estimate.
@@ -36,6 +44,12 @@ We repeated the estimate within three adult age groups using the same weights an
 ![Age-group examination-weighted BMI estimates with design-based confidence intervals](../../assets/images/nhanes-bmi-age-domains.png)
 
 *Dashed line marks the all-adult estimate, 29.16 kg/m². Group sample counts are unweighted. The intervals quantify uncertainty in each mean.*
+
+## Reading the age comparison
+
+The group sizes in the chart are counts of measured respondents. The points are population estimates after weighting, so a group’s count alone does not determine its mean or its uncertainty. The dashed line marks the overall weighted adult mean, giving each subgroup the same reference.
+
+The age bands are descriptive. A higher estimated mean for ages 40–59 describes the weighted sample in that survey cycle. A formal comparison between two group means would use a survey contrast with the joint design-based variance of the estimates.
 
 ## Reproduce the estimate
 
