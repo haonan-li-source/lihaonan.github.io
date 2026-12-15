@@ -40,7 +40,7 @@ description: A quantitative research portfolio using statistical modeling, machi
 <section class="proof-bar" aria-label="Portfolio highlights">
   <div class="proof-shell">
     <div class="proof-item proof-item-wide"><strong>60+</strong><span>honors and credentials across national, municipal, and university levels</span></div>
-    <div class="proof-item"><strong>10</strong><span>selected projects</span></div>
+    <div class="proof-item"><strong>14</strong><span>selected projects</span></div>
     <div class="proof-item"><strong>4</strong><span>internships</span></div>
     <div class="proof-item"><strong>1 + 1</strong><span>published paper and published patent application</span></div>
   </div>
@@ -130,14 +130,18 @@ description: A quantitative research portfolio using statistical modeling, machi
 <section id="coursework" class="home-section section-white">
   <div class="section-shell">
     <div class="section-heading compact-heading">
-      <div><p class="section-kicker">Selected course projects</p><h2>Methods tested on real data</h2></div>
-      <p>Included selectively for analytical design, reproducibility, and the quality of the final evidence—not simply because they were course assignments.</p>
+      <div><p class="section-kicker">Coursework and applied projects</p><h2>Methods tested on real data</h2></div>
+      <p>Coursework and team studies in statistical inference, predictive modeling, and data engineering.</p>
     </div>
     <div class="course-grid">
       <article class="course-card"><p class="eyebrow">Financial NLP</p><h3><a href="./projects/sp500-sentiment/">Financial News Sentiment and the S&amp;P 500</a></h3><p>The best next-day direction model reached 51.4% balanced accuracy, close to chance.</p><a class="course-demo-link" href="{{ '/demos/sp500-sentiment/' | relative_url }}">Open interactive dashboard</a><strong>18,153 headlines · 3,506 trading days</strong></article>
       <article class="course-card"><p class="eyebrow">Econometrics</p><h3><a href="./projects/us-inflation/">U.S. Inflation and Macroeconomic Factors</a></h3><p>Inflation was persistent, and WTI oil-price growth remained positively associated with CPI inflation across model specifications.</p><strong>298 months · AR(3) · HAC inference</strong></article>
       <article class="course-card"><p class="eyebrow">Nonparametric statistics</p><h3><a href="./projects/sleep-health/">Sleep, Stress, and Lifestyle</a></h3><p>Shorter sleep was associated with higher stress in this sample (Spearman ρ = −0.811).</p><strong>374 records · rank and exact methods</strong></article>
       <article class="course-card"><p class="eyebrow">Customer analytics</p><h3><a href="./projects/yelp-sentiment/">Tucson Yelp Sentiment Analysis</a></h3><p>Identified four distinct profiles among repeat reviewers using ratings, sentiment, and engagement.</p><strong>2,000 reviews · four clusters</strong></article>
+      <article class="course-card"><p class="eyebrow">Bayesian modeling</p><h3><a href="./projects/fan-vote-modeling/">Estimating Fan Vote Shares and Comparing Scoring Rules</a></h3><p>Reconstructed plausible fan vote shares from observed eliminations and used them to compare ranking and percentage rules.</p><strong>34 seasons · 264 elimination weeks</strong></article>
+      <article class="course-card"><p class="eyebrow">High-dimensional statistics</p><h3><a href="./projects/high-dimensional-cancer/">High-Dimensional Cancer Type Classification with RNA-Seq</a></h3><p>Studied feature screening, penalized classification, and selection stability on a five-class RNA-Seq benchmark.</p><strong>801 samples · 20,531 features</strong></article>
+      <article class="course-card"><p class="eyebrow">Survey statistics</p><h3><a href="./projects/nhanes-survey-design/">Complex Survey Inference with NHANES</a></h3><p>Used stratification, clustering, and examination weights to estimate mean adult BMI and its design-based uncertainty.</p><strong>5,520 adult BMI observations in the reanalysis</strong></article>
+      <article class="course-card"><p class="eyebrow">Data engineering</p><h3><a href="./projects/distributed-store-upload/">Distributed Store Data Upload over TCP and UDP</a></h3><p>Built an ingestion system that normalizes store files, uploads records over TCP or UDP, logs transfer times, and saves data by store.</p><strong>4 stores · 1,014 records</strong></article>
     </div>
   </div>
 </section>

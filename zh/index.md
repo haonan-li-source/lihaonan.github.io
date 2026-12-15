@@ -37,7 +37,7 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
 <section class="proof-bar" aria-label="作品集概览">
   <div class="proof-shell">
     <div class="proof-item proof-item-wide"><strong>60+</strong><span>国家级、省市级及校院级荣誉与资质</span></div>
-    <div class="proof-item"><strong>10</strong><span>项代表项目</span></div>
+    <div class="proof-item"><strong>14</strong><span>项代表项目</span></div>
     <div class="proof-item"><strong>4</strong><span>段实习经历</span></div>
     <div class="proof-item"><strong>1 + 1</strong><span>已发表论文与已公开专利申请</span></div>
   </div>
@@ -78,12 +78,16 @@ description: 运用统计建模、机器学习与可复现工程方法，将复�
 
 <section id="coursework" class="home-section section-white">
   <div class="section-shell">
-    <div class="section-heading compact-heading"><div><p class="section-kicker">精选课程项目</p><h2>在真实数据上检验方法</h2></div><p>这些项目的入选依据是分析设计、可复现性与最终证据质量，而不是因为它们仅仅完成了课程要求。</p></div>
+    <div class="section-heading compact-heading"><div><p class="section-kicker">课程与应用项目</p><h2>在真实数据上检验方法</h2></div><p>课程作业与团队研究涵盖统计推断、预测建模和数据工程。</p></div>
     <div class="course-grid">
       <article class="course-card"><p class="eyebrow">金融 NLP</p><h3><a href="../projects/sp500-sentiment/">金融新闻情绪与 S&amp;P 500</a></h3><p>次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。</p><a class="course-demo-link" href="{{ '/demos/sp500-sentiment/' | relative_url }}">打开交互看板</a><strong>18,153 条新闻 · 3,506 个交易日</strong></article>
       <article class="course-card"><p class="eyebrow">计量经济学</p><h3><a href="../projects/us-inflation/">美国通胀与宏观因素</a></h3><p>通胀具有较强的持续性。不同模型设定下，WTI 油价增速与 CPI 通胀均呈正相关。</p><strong>298 个月度观测 · AR(3) · HAC 推断</strong></article>
       <article class="course-card"><p class="eyebrow">非参数统计</p><h3><a href="../projects/sleep-health/">睡眠、压力与生活方式</a></h3><p>样本中，睡眠时间较短的人往往压力较高（Spearman ρ = −0.811）。</p><strong>374 条记录 · 秩方法与精确方法</strong></article>
       <article class="course-card"><p class="eyebrow">客户分析</p><h3><a href="../projects/yelp-sentiment/">图森 Yelp 评论情绪分析</a></h3><p>根据评分、情绪和互动特征，在多次发表评论的用户中识别出四类匿名画像。</p><strong>2,000 条评论 · 4 个聚类</strong></article>
+      <article class="course-card"><p class="eyebrow">贝叶斯建模</p><h3><a href="../projects/fan-vote-modeling/">观众得票反推与计分规则比较</a></h3><p>用评委评分和淘汰结果反推观众得票比例，并模拟比较排名制和百分比制。</p><strong>34 季 · 264 个淘汰周</strong></article>
+      <article class="course-card"><p class="eyebrow">高维统计</p><h3><a href="../projects/high-dimensional-cancer/">基于 RNA-Seq 的超高维癌症类型分类</a></h3><p>在五类 RNA-Seq 数据上研究特征筛选、正则化分类与变量入选稳定性。</p><strong>801 个样本 · 20,531 个特征</strong></article>
+      <article class="course-card"><p class="eyebrow">抽样统计</p><h3><a href="../projects/nhanes-survey-design/">NHANES 复杂抽样推断</a></h3><p>结合分层、整群与体检权重，估计成人平均 BMI 及其抽样误差。</p><strong>复核分析纳入 5,520 个成人 BMI 观测</strong></article>
+      <article class="course-card"><p class="eyebrow">数据工程</p><h3><a href="../projects/distributed-store-upload/">分布式门店数据上传系统</a></h3><p>独立实现门店数据标准化、TCP/UDP 传输、耗时记录和分店存储。</p><strong>4 家门店 · 1,014 条记录</strong></article>
     </div>
   </div>
 </section>
