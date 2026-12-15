@@ -34,6 +34,14 @@ The original Season 5 example makes this visible. Several contestants’ curves 
 
 *Original project figure. Each curve summarizes the retained vote-share draws for one contestant. Overlapping curves show how several voter rankings can remain consistent with the same elimination.*
 
+### How uncertainty changes across weeks
+
+Season 19 shows how the width of each contestant’s 95% posterior interval changed during the competition. For most contestants who continued, the intervals narrowed sharply from week 1 to week 2. Several widened again later in the season. Wider intervals indicate that a broader range of vote shares remains compatible with the model and the observed results.
+
+![Week-by-week widths of estimated fan vote-share intervals in season 19](../../assets/images/fan-vote-uncertainty-season-19.png)
+
+*Original project figure. Each line tracks the width of one contestant’s 95% posterior vote-share interval across weeks.*
+
 ## What changes when the rules change?
 
 We reused the scores and estimated votes from **264 elimination weeks across 34 seasons** and changed the scoring rule in the replay.
