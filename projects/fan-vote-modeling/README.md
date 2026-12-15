@@ -4,7 +4,7 @@
 
 Team modeling project · 34 seasons · 264 elimination weeks
 
-[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/fan-vote-modeling/)
+[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/fan-vote-modeling/) · [Read original modeling report (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/fan-vote-modeling-report.pdf)
 
 Reconstructed plausible fan vote shares from observed eliminations and used them to compare ranking and percentage rules.
 

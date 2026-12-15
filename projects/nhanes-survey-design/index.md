@@ -9,7 +9,9 @@ title: Complex Survey Inference with NHANES
 
 <div class="project-meta"><strong>Format:</strong> Team course project · Survey Data Analysis &nbsp; · &nbsp; 5,520 adult BMI observations in the reanalysis</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/nhanes-survey-design">Read project README</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/blob/main/projects/nhanes-survey-design/reanalyze_bmi.py">View reanalysis code</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/nhanes-survey-course-report.pdf' | relative_url }}">Read original course report (PDF)</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/nhanes-survey-design">Read project README</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/blob/main/projects/nhanes-survey-design/reanalyze_bmi.py">View reanalysis code</a></div>
+
+The English report records the original course analysis. The estimates below come from the examination-weighted reanalysis.
 
 ## Project at a glance
 

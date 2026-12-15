@@ -62,3 +62,23 @@ I used pandas for preparation, Python sockets for transport, and openpyxl for wo
 I inspected two kinds of evidence. The logs recorded completion and duration for each store, which let me compare the two implementations under the same local setup. The workbook checked a different part of the problem: it showed whether the records had made it into a usable downstream structure, grouped by the correct store.
 
 The timings come from a local loopback test, so they compare this implementation and workload on one machine. The reusable part of the project is the separation between data preparation, transfer, and ingestion. A new store with a different input schema needs a new field mapping, while the shared transport and storage format can stay the same.
+
+## Run the upload locally
+
+[Python source](store_upload.py). The source is a runnable transcription of the course report's code appendix. It keeps the four input mappings and the TCP/UDP workflow, with explicit message framing and confirmation after the workbook is written. The host is the local loopback interface.
+
+Install pandas and openpyxl, then prepare a store file using one of the four mappings.
+
+~~~bash
+python -m pip install pandas openpyxl
+python store_upload.py prepare A A.xlsx processed_A.csv
+~~~
+
+Start the receiver in one terminal and run the upload in a second terminal.
+
+~~~bash
+python store_upload.py serve
+python store_upload.py upload processed_A.csv tcp
+~~~
+
+Use `udp` as the last argument to select the other transport. The receiver writes `service.xlsx` and `server_log.txt`.

@@ -9,7 +9,7 @@ title: Distributed Store Data Upload over TCP and UDP
 
 <div class="project-meta"><strong>Format:</strong> Individual course project · Distributed Computing &nbsp; · &nbsp; 4 stores · 1,014 records</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/distributed-store-upload">Read project README</a></div>
+<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/blob/main/projects/distributed-store-upload/store_upload.py">View Python source</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/distributed-store-upload">Read project README</a></div>
 
 ## Project at a glance
 

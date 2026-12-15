@@ -59,3 +59,21 @@ Windows 本地回环测试上传了 **1,014 条记录**，输出四张门店工�
 我分别看服务器日志和输出工作簿。日志用来核对门店、传输是否结束、耗时是多少。工作簿则用来检查记录最终是否落到了正确的门店表里。两者分别对应「能否完成传输」和「能否产出下游可用的数据」。
 
 表里的耗时来自同一台机器上的本地回环测试，反映的是这次测试条件下两种实现的表现。更容易迁移的是系统分层：新增一家门店时，只需补上该门店的字段映射，就能沿用已有的传输和存储格式。
+
+## 在本地运行上传流程
+
+[Python 代码](store_upload.py)根据课程报告中的代码附录整理，保留了四家门店的字段映射和 TCP/UDP 流程，并明确了消息边界与写表完成后的确认。服务端监听本机回环地址。
+
+~~~bash
+python -m pip install pandas openpyxl
+python store_upload.py prepare A A.xlsx processed_A.csv
+~~~
+
+在一个终端启动服务端，另一个终端执行上传。
+
+~~~bash
+python store_upload.py serve
+python store_upload.py upload processed_A.csv tcp
+~~~
+
+将最后的参数改为 `udp` 可测试另一条路径。服务端会输出 `service.xlsx` 和 `server_log.txt`。

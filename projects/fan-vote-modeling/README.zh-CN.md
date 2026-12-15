@@ -13,7 +13,7 @@
 
 ![观众得票反推与计分规则比较](../../assets/images/fan-vote-modeling.png)
 
-[英文项目页](https://haonan-li-source.github.io/lihaonan.github.io/projects/fan-vote-modeling/)
+[英文项目页](https://haonan-li-source.github.io/lihaonan.github.io/projects/fan-vote-modeling/) · [阅读英文原报告](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/fan-vote-modeling-report.pdf)
 
 ## 从淘汰记录推断观众得票
 
