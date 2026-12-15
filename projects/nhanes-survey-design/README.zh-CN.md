@@ -50,12 +50,6 @@
 
 40–59 岁组的点估计最高，描述的是这一调查周期的加权结果。如果要检验两个年龄组的均值差异，还需要利用调查设计专门估计均值差的方差。
 
-## 复算
+## 数据与代码
 
-从 CDC 下载两个 XPT 文件，安装 pandas 后运行。
-
-~~~bash
-python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT --by-age
-~~~
-
-[CDC 人口学数据](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC 体格测量数据](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC 权重指南](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)
+[BMI 复算脚本](reanalyze_bmi.py) · [CDC 人口学数据](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC 体格测量数据](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC 权重指南](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)
