@@ -20,6 +20,14 @@ I built the complete Python client–server pipeline. The four stores supplied s
 2. **Choose a transport.** An initial UDP handshake negotiates which mode to use. The TCP path reuses one connection per upload, and the two paths serialize records as JSON.
 3. **Store and verify.** The server buffers incoming records, writes one worksheet per store, and logs completion time and upload duration. I checked both the logs and the resulting workbook.
 
+![Architecture showing normalization, protocol negotiation, TCP and UDP paths, and server-side storage](../../assets/images/distributed-upload-architecture.png)
+
+*The system uses UDP for negotiation in both modes. Both payload paths converge on the same record schema, server buffer, and store-specific worksheet writer.*
+
+## How I checked the handoff
+
+The client sends a completion message to end a batch. The server uses the store identifier in the received records to select the worksheet, writes a fresh sheet for the batch, and logs its duration. A repeat upload updates that store’s sheet. This made it possible to check the transfer in the log and then inspect the corresponding output sheet.
+
 ## Course validation
 
 The Windows loopback test uploaded **1,014 records** and produced a workbook with four store sheets. The timings below describe the two implementations under this test setup.

@@ -21,6 +21,22 @@ When expression variables vastly outnumber samples, a model can pick up features
 3. **Compare regularization choices.** Ridge shrinks coefficients, lasso can set coefficients to zero, and elastic net combines both penalties. Adaptive lasso uses an initial ridge fit to weight the penalties. XGBoost is a nonlinear comparator.
 4. **Check which variables return.** The analysis refit lasso on **50** training-set resamples and tallied feature-selection frequencies. This checks whether a variable repeatedly enters the model as the sample changes.
 
+## What the fitted models reveal
+
+The presentation includes a held-out lasso confusion matrix with **158 correct classifications out of 159**. The single error was a breast tumor sample classified as lung adenocarcinoma. The matrix shows where the reported error occurred on that split, including for the smaller classes.
+
+![Lasso held-out confusion matrix with one BRCA-to-LUAD error](../../assets/images/cancer-lasso-confusion.png)
+
+*Redrawn from the lasso confusion matrix and class counts in the course presentation.*
+
+The expression heatmap gives a second view of the classification signal. Its color band identifies the tumor type for each sample, while the rows show standardized expression for selected features. The coefficient path shows how the BRCA coefficients enter or change magnitude as the lasso penalty relaxes. Together the figures connect visible differences in expression to the way a sparse model uses those differences.
+
+![Heatmap of selected expression features with sample tumor-type annotations](../../assets/images/cancer-expression-heatmap.png)
+
+![Lasso regularization path for selected features in the BRCA class](../../assets/images/cancer-coefficient-path.png)
+
+*Original figures from the course presentation. The feature labels are the anonymized identifiers in the benchmark.*
+
 ## Dataset and interpretation
 
 UCI lists **801 samples** across five tumor types. The public benchmark uses anonymized gene identifiers. Selection frequencies describe which features repeatedly contributed within the fitted workflow and help interpret its sparse models.

@@ -29,12 +29,20 @@ Taylor linearization expresses sampling uncertainty through each observation’s
 | Design-based standard error | 0.17 kg/m² |
 | 95% confidence interval | 28.79–29.53 kg/m² |
 
+## A worked domain comparison
+
+We repeated the estimate within three adult age groups using the same weights and variance method. The weighted mean was **28.62** at ages 20–39, **29.67** at ages 40–59, and **29.18** at ages 60 and above. The point estimates and intervals tell different parts of the story. The middle age group had the highest estimated mean, and the intervals show how much uncertainty remains around each estimate.
+
+![Age-group examination-weighted BMI estimates with design-based confidence intervals](../../assets/images/nhanes-bmi-age-domains.png)
+
+*Dashed line marks the all-adult estimate, 29.16 kg/m². Group sample counts are unweighted. The intervals quantify uncertainty in each mean.*
+
 ## Reproduce the estimate
 
 Download the two XPT files from CDC and run the script with pandas installed.
 
 ~~~bash
-python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT
+python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT --by-age
 ~~~
 
 [CDC demographics](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC body measures](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC weighting guide](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)

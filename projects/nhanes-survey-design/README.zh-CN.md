@@ -26,12 +26,20 @@ NHANES 的受访者抽中概率不同，抽样过程还有分层和整群结构�
 | 考虑抽样设计的标准误 | 0.17 kg/m² |
 | 95% 置信区间 | 28.79–29.53 kg/m² |
 
+## 按成人年龄分组复核
+
+用相同的体检权重和方差方法，得到三个年龄组的平均 BMI：**20–39 岁 28.62、40–59 岁 29.67、60 岁及以上 29.18**（kg/m²）。40–59 岁组的点估计最高，图中的区间同时展示了各组均值的抽样不确定性。
+
+![三个成人年龄组的加权 BMI 均值和 95% 置信区间](../../assets/images/nhanes-bmi-age-domains.png)
+
+*虚线是全部成人的估计均值 29.16 kg/m²，括号内样本数为未加权计数。*
+
 ## 复算
 
 从 CDC 下载两个 XPT 文件，安装 pandas 后运行。
 
 ~~~bash
-python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT
+python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT --by-age
 ~~~
 
 [CDC 人口学数据](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC 体格测量数据](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC 权重指南](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)
