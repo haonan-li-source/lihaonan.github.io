@@ -12,20 +12,29 @@ Used stratification, clustering, and examination weights to estimate mean adult 
 
 *Portfolio reanalysis of adult BMI, using examination weights and Taylor-linearized variance. Error bar shows the 95% design-based confidence interval.*
 
-## Research question
+## Why the survey design matters
 
-NHANES uses unequal selection probabilities, stratification, and clustering. This team course project studied how those design choices affect population estimates and their standard errors, using weighted summaries, domain estimates, and survey regression.
+NHANES uses unequal selection probabilities, clustering, and stratification. The team course report used weighted summaries, nonresponse analysis, domain estimates, and survey regression to study how that design changes the analysis. The portfolio reanalysis isolates one question: estimating mean adult BMI from the 2013–2014 public files.
 
-## Methods
+## Estimating BMI and its sampling uncertainty
 
-For the portfolio reanalysis, the 2013–2014 demographics and body-measure files were joined by respondent ID. The estimate uses the Mobile Examination Center examination weight and the adult domain (age 20 or older with observed BMI). Taylor linearization aggregates weighted residual contributions by primary sampling unit within strata, retaining zero contributions from examined respondents outside the domain.
+We joined the demographics and body-measure files by respondent ID. The analysis domain is adults aged 20 or older with recorded BMI. Since BMI is collected during the physical exam, the reanalysis uses the **Mobile Examination Center weight**.
 
-## Key results
+Taylor linearization expresses sampling uncertainty through each observation’s weighted deviation from the mean. The script sums these contributions within primary sampling units before estimating variation across the two units in each of **15 strata**. Examined respondents outside the analysis domain contribute zero while remaining in the survey design used to estimate variance.
 
-The reanalysis included 5,520 adults with observed BMI. The examination-weighted mean was **29.16 kg/m²**, with a design-based standard error of **0.17** and a 95% confidence interval of **28.79–29.53** (15 design degrees of freedom). These figures are from the portfolio reanalysis using exam weights.
+| Estimate | Result |
+| --- | ---: |
+| Adults with measured BMI | 5,520 |
+| Examination-weighted mean BMI | 29.16 kg/m² |
+| Design-based standard error | 0.17 kg/m² |
+| 95% confidence interval | 28.79–29.53 kg/m² |
 
-## Data and reproduction
+## Reproduce the estimate
 
-[CDC NHANES 2013–2014 demographics](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC body measures](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC weighting guidance](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)
+Download the two XPT files from CDC and run the script with pandas installed.
 
-Run `python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT` with pandas installed.
+~~~bash
+python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT
+~~~
+
+[CDC demographics](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC body measures](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC weighting guide](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)

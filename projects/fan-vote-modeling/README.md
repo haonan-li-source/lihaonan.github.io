@@ -12,20 +12,19 @@ Reconstructed plausible fan vote shares from observed eliminations and used them
 
 *Share of elimination outcomes that changed in the team's counterfactual replay when switching the scoring rule.*
 
-## Research question
+## From eliminations to vote shares
 
-Judges’ scores and elimination outcomes are observable, while audience vote shares are hidden. The team treated reconstruction as an inverse problem and asked how strongly the scoring rule itself can alter who goes home.
+In *Dancing with the Stars*, judges’ scores and eliminations are public. Several different splits of the hidden audience vote can yield the same elimination. We used a Dirichlet prior, which keeps each candidate split on the same 100% scale, and informed it with contestants’ age, industry, partner, region, and estimated support from the previous week.
 
-## Methods
+Each week we simulated **20,000** vote splits, replayed that season’s scoring rule, and kept draws consistent with the observed elimination. The retained draws gave us an estimated vote share and a 95% credible interval for each contestant. Overlapping intervals show where the elimination alone gives little information about the ordering of fan support.
 
-- Modeled each week’s vote shares with a Dirichlet prior informed by contestant features and recent performance.
-- Drew 20,000 candidate vote vectors per week and retained draws consistent with the observed elimination. The retained draws describe a distribution of feasible vote shares.
-- Replayed weeks under the alternate scoring rule and compared the sensitivity of outcomes to switching from ranks to percentages and vice versa.
+## What changes when the rules change?
 
-## Key results
+We reused the scores and estimated votes from **264 elimination weeks across 34 seasons** and changed the scoring rule in the replay.
 
-The team analyzed 264 elimination weeks across 34 seasons. In the rule-switch simulations, changing from ranks to percentages reversed 21.21% of outcomes. The reverse switch changed 7.58%. Reproducing observed eliminations is the acceptance criterion for each draw, so it measures consistency with the observed constraints.
+| Rule change | Eliminations that changed |
+| --- | ---: |
+| Ranking to percentage scoring | 21.21% |
+| Percentage scoring to ranking | 7.58% |
 
-## Design contribution
-
-The project separates two questions: what vote shares are compatible with an observed outcome, and what the same inferred votes would imply under a different decision rule. This preserves uncertainty in the inputs when comparing the rules.
+Converting scores to ranks compresses the differences between contestants, while percentage scoring uses their relative margins. The reversal rates quantify how sensitive the simulated outcomes were to that design choice.

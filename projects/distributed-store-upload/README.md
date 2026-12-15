@@ -12,20 +12,23 @@ Built an ingestion system that normalizes store files, uploads records over TCP 
 
 *Transfer times recorded in the course test environment for the two implementations. The values describe this workload and setup.*
 
-## Engineering problem
+## From four stores to one workbook
 
-Four stores supplied inconsistent spreadsheet and CSV exports. I built a client–server pipeline that converted them to a common schema, uploaded the records over either TCP or UDP, and stored them by source in a shared workbook.
+I built the complete Python client–server pipeline. The four stores supplied spreadsheets and CSVs with different layouts, so the first step was to make the fields mean the same thing across sources.
 
-## System design
+1. **Normalize inputs.** I mapped each source to six fields: store, product description, price, unit, quantity, and supplier. The preparation step repairs recoverable encoding problems and preserves missing prices. Treating a missing price as zero would make the item appear free.
+2. **Choose a transport.** An initial UDP handshake negotiates which mode to use. The TCP path reuses one connection per upload, and the two paths serialize records as JSON.
+3. **Store and verify.** The server buffers incoming records, writes one worksheet per store, and logs completion time and upload duration. I checked both the logs and the resulting workbook.
 
-- Normalized field names, repaired recoverable encoding errors, and preserved missing fields as null values.
-- Used an initial UDP handshake to select the transfer mode. The TCP path reused one connection per upload, and both paths serialized records as JSON.
-- Logged client and server timings and buffered records before writing a sheet for each store.
+## Course validation
 
-## Validation
+The Windows loopback test uploaded **1,014 records** and produced a workbook with four store sheets. The timings below describe the two implementations under this test setup.
 
-The course report documents 1,014 records across four stores and the resulting four-sheet workbook. In the recorded runs, TCP transfer times were 0.31–0.76 s and UDP times were 0.10–0.11 s. The timings characterize the two implementations in the course setup.
+| Store | Records | TCP | UDP |
+| --- | ---: | ---: | ---: |
+| A | 298 | 0.76 s | 0.11 s |
+| B | 120 | 0.31 s | 0.10 s |
+| C | 297 | 0.76 s | 0.11 s |
+| D | 299 | 0.76 s | 0.11 s |
 
-## What I built
-
-I designed and implemented the data preparation, transport, logging, and storage components. The protocol timings and per-store workbook provided separate checks for transfer cost and successful ingestion.
+I used pandas for preparation, Python sockets for transport, and openpyxl for workbook storage.
