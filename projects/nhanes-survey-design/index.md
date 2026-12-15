@@ -52,13 +52,7 @@ The group sizes in the chart are counts of measured respondents. The points are 
 
 The age bands are descriptive. A higher estimated mean for ages 40–59 describes the weighted sample in that survey cycle. A formal comparison between two group means would use a survey contrast with the joint design-based variance of the estimates.
 
-## Reproduce the estimate
-
-Download the two XPT files from CDC and run the script with pandas installed.
-
-~~~bash
-python reanalyze_bmi.py DEMO_H.XPT BMX_H.XPT --by-age
-~~~
+## Data sources
 
 [CDC demographics](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm) · [CDC body measures](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.htm) · [CDC weighting guide](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx)
 
