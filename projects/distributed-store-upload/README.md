@@ -4,7 +4,9 @@
 
 Individual course project · Distributed Computing · 4 stores · 1,014 records
 
-[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/distributed-store-upload/)
+[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/distributed-store-upload/) · [English translation (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-en.pdf) · [Chinese original (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-zh-CN.pdf)
+
+The original course report was written in Chinese. The English translation is provided for international review.
 
 Built an ingestion system that normalizes store files, uploads records over TCP or UDP, logs transfer times, and saves data by store.
 

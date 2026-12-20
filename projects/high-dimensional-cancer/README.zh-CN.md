@@ -5,6 +5,10 @@
 801 个样本 · 20,531 个特征
 
 
+[英文译版（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-en.pdf) · [中文原稿（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf)
+
+原课程论文以中文撰写，英文译版供国际读者审阅。
+
 ## 项目在做什么
 
 输入是 **801 个肿瘤样本、20,531 个 RNA-Seq 表达特征**和五类癌种标签。真正的建模难点从特征选择开始：候选特征远多于样本，很容易把某次抽样中特有的模式当成稳定信号。项目把训练集筛选和带惩罚的多分类 Logistic 回归连起来，再通过留出集混淆矩阵和模型诊断观察分类器学到了什么。

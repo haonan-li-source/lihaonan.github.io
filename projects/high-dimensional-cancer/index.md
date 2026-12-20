@@ -9,7 +9,9 @@ title: High-Dimensional Cancer Type Classification with RNA-Seq
 
 <div class="project-meta"><strong>Format:</strong> Course project · High-Dimensional Data Analysis &nbsp; · &nbsp; 801 samples · 20,531 features</div>
 
-<div class="project-actions"><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/high-dimensional-cancer">Read project README</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/high-dimensional-cancer-course-paper-en.pdf' | relative_url }}">Read English translation (PDF)</a><a class="button" href="{{ '/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf' | relative_url }}">Chinese original (PDF)</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/high-dimensional-cancer">Read project README</a></div>
+
+The original course report was written in Chinese. The English translation is provided for international review.
 
 ## Project at a glance
 

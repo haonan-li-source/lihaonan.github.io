@@ -5,6 +5,10 @@
 4 家门店 · 1,014 条记录
 
 
+[英文译版（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-en.pdf) · [中文原稿（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-zh-CN.pdf)
+
+原课程论文以中文撰写，英文译版供国际读者审阅。
+
 ## 项目在做什么
 
 我为四家门店实现了一套 Python 客户端和服务端，将门店记录集中到一个工作簿。原始数据来自不同的 Excel 和 CSV 文件，有些列的位置不同，有些文本还有乱码。我负责数据清洗、传输协议协商、服务端接收，以及最后的落盘核验。

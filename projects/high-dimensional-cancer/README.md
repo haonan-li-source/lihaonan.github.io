@@ -4,7 +4,9 @@
 
 Course project · High-Dimensional Data Analysis · 801 samples · 20,531 features
 
-[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/high-dimensional-cancer/)
+[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/high-dimensional-cancer/) · [English translation (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-en.pdf) · [Chinese original (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf)
+
+The original course report was written in Chinese. The English translation is provided for international review.
 
 Studied feature screening, penalized classification, and selection stability on a five-class RNA-Seq benchmark.
 
