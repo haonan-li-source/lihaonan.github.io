@@ -5,7 +5,7 @@
 4 家门店 · 1,014 条记录
 
 
-[英文译版（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-en.pdf) · [中文原稿（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-zh-CN.pdf)
+[分布式门店数据上传课程报告（英文译版）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-en.pdf) · [分布式门店数据上传课程报告（中文原稿）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/distributed-store-upload-course-report-zh-CN.pdf)
 
 原课程论文以中文撰写，英文译版供国际读者审阅。
 

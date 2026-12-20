@@ -9,7 +9,7 @@ title: Distributed Store Data Upload over TCP and UDP
 
 <div class="project-meta"><strong>Format:</strong> Individual course project · Distributed Computing &nbsp; · &nbsp; 4 stores · 1,014 records</div>
 
-<div class="project-actions"><a class="button" href="{{ '/assets/papers/distributed-store-upload-course-report-en.pdf' | relative_url }}">Read English translation (PDF)</a><a class="button" href="{{ '/assets/papers/distributed-store-upload-course-report-zh-CN.pdf' | relative_url }}">Chinese original (PDF)</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/blob/main/projects/distributed-store-upload/store_upload.py">View Python source</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/distributed-store-upload">Read project README</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/distributed-store-upload-course-report-en.pdf' | relative_url }}">Distributed Store Upload Report (English PDF)</a><a class="button" href="{{ '/assets/papers/distributed-store-upload-course-report-zh-CN.pdf' | relative_url }}">Distributed Store Upload Report (Chinese PDF)</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/blob/main/projects/distributed-store-upload/store_upload.py">View Python source</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/distributed-store-upload">Read project README</a></div>
 
 The original course report was written in Chinese. The English translation is provided for international review.
 

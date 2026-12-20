@@ -5,7 +5,7 @@
 801 个样本 · 20,531 个特征
 
 
-[英文译版（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-en.pdf) · [中文原稿（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf)
+[超高维癌症分类论文（英文译版）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-en.pdf) · [超高维癌症分类论文（中文原稿）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf)
 
 原课程论文以中文撰写，英文译版供国际读者审阅。
 
