@@ -4,7 +4,7 @@
 
 Course project · High-Dimensional Data Analysis · 801 samples · 20,531 features
 
-[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/high-dimensional-cancer/) · [Cancer Classification Paper (English translation, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-en.pdf) · [Cancer Classification Paper (Chinese original, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf)
+[Cancer Classification Paper (English translation, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-en.pdf) · [Cancer Classification Paper (Chinese original, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/high-dimensional-cancer-course-paper-zh-CN.pdf) · [Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/high-dimensional-cancer/)
 
 The original course report was written in Chinese. The English translation is provided for international review.
 
