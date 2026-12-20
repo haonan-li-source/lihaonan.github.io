@@ -9,7 +9,7 @@ title: SafeTrace Asset Security Platform
 
 <div class="project-meta"><strong>Role:</strong> Technical lead in a five-person team &nbsp; · &nbsp; <strong>Recognition:</strong> Beijing municipal-level entrepreneurship training project, rated Outstanding at completion</div>
 
-<div class="project-actions"><a class="button" href="{{ '/assets/papers/safetrace-business-plan-en.pdf' | relative_url }}">Read business plan in English</a><a class="button" href="{{ '/assets/papers/safetrace-business-plan-zh-public.pdf' | relative_url }}">Chinese original</a><a class="button" href="https://github.com/haonan-li-source/safetrace-asset-security-platform">View repository</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/safetrace-business-plan-en.pdf' | relative_url }}">SafeTrace Business Plan (English PDF)</a><a class="button" href="{{ '/assets/papers/safetrace-business-plan-zh-public.pdf' | relative_url }}">SafeTrace Business Plan (Chinese PDF)</a><a class="button" href="https://github.com/haonan-li-source/safetrace-asset-security-platform">View repository</a></div>
 
 <figure class="project-figure"><img src="../../assets/images/safetrace-system-showcase.png" alt="SafeTrace multi-scenario asset protection console with web and mobile interfaces"><figcaption>The English-localized project showcase connects the web control center, mobile tracking interface, device status, geofence monitoring, route replay, and response actions. All displayed routes and statuses are simulated.</figcaption></figure>
 
@@ -48,8 +48,8 @@ Open the static `index.html` file in a modern browser. No build step or external
 
 The team submitted its original documents in Chinese through a university entrepreneurship program. English translations are available for international review.
 
-- [Completion report excerpt — English translation (PDF)]({{ '/assets/papers/safetrace-completion-report-en-public-excerpt.pdf' | relative_url }})
-- [Completion report — Chinese original, public excerpt]({{ '/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf' | relative_url }})
-- [Official Outstanding-completion certificate — Chinese original]({{ '/assets/papers/safetrace-outstanding-completion-certificate.pdf' | relative_url }})
+- [SafeTrace Completion Report Excerpt (English translation, PDF)]({{ '/assets/papers/safetrace-completion-report-en-public-excerpt.pdf' | relative_url }})
+- [SafeTrace Completion Report Excerpt (Chinese original, PDF)]({{ '/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf' | relative_url }})
+- [SafeTrace Outstanding Completion Certificate (Chinese original)]({{ '/assets/papers/safetrace-outstanding-completion-certificate.pdf' | relative_url }})
 
 <div class="tag-list"><span>Asset Tracking</span><span>Risk Management</span><span>JavaScript</span><span>Geofencing</span><span>IoT Prototype</span></div>

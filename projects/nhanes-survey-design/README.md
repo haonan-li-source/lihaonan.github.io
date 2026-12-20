@@ -4,7 +4,7 @@
 
 Team course project · Survey Data Analysis · 5,520 adult BMI observations in the reanalysis
 
-[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/nhanes-survey-design/) · [Read original course report (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/nhanes-survey-course-report.pdf)
+[Portfolio case study](https://haonan-li-source.github.io/lihaonan.github.io/projects/nhanes-survey-design/) · [NHANES Complex Survey and BMI Analysis Report (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/nhanes-survey-course-report.pdf)
 
 The linked English report records the original course analysis. The BMI results on this page come from the separate reanalysis using examination weights.
 

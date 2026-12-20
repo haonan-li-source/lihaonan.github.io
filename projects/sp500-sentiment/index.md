@@ -9,7 +9,7 @@ title: Financial News Sentiment and the S&P 500
 
 <div class="project-meta"><strong>Role:</strong> Evaluation lead in a five-person capstone &nbsp; · &nbsp; <strong>Period:</strong> 2008–2024 &nbsp; · &nbsp; <strong>Focus:</strong> time-aware validation</div>
 
-<div class="project-actions"><a class="button" href="{{ '/assets/papers/sp500-capstone-report.pdf' | relative_url }}">Read capstone report</a><a class="button" href="{{ '/demos/sp500-sentiment/' | relative_url }}">Open interactive dashboard</a><a class="button" href="https://github.com/haonan-li-source/sp500-news-sentiment">View repository</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/sp500-capstone-report.pdf' | relative_url }}">S&P 500 News Sentiment Capstone Report (PDF)</a><a class="button" href="{{ '/demos/sp500-sentiment/' | relative_url }}">Open interactive dashboard</a><a class="button" href="https://github.com/haonan-li-source/sp500-news-sentiment">View repository</a></div>
 
 <figure class="project-figure"><img src="{{ '/assets/images/sp500-dashboard-overview.png' | relative_url }}" alt="Overview of the S&amp;P 500 news-sentiment research dashboard"><figcaption>The dashboard summarizes the headline dataset, the best direction-prediction result, and how backtest performance varied across market regimes.</figcaption></figure>
 

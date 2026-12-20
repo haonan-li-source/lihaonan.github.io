@@ -9,7 +9,7 @@ title: Estimating Fan Vote Shares and Comparing Scoring Rules
 
 <div class="project-meta"><strong>Format:</strong> Team modeling project &nbsp; · &nbsp; 34 seasons · 264 elimination weeks</div>
 
-<div class="project-actions"><a class="button" href="{{ '/assets/papers/fan-vote-modeling-report.pdf' | relative_url }}">Read original modeling report (PDF)</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/fan-vote-modeling">Read project README</a></div>
+<div class="project-actions"><a class="button" href="{{ '/assets/papers/fan-vote-modeling-report.pdf' | relative_url }}">Fan Vote Estimation and Scoring Rules Report (PDF)</a><a class="button" href="https://github.com/haonan-li-source/lihaonan.github.io/tree/main/projects/fan-vote-modeling">Read project README</a></div>
 
 ## Project at a glance
 

@@ -13,7 +13,7 @@
 
 ![NHANES 复杂抽样推断](../../assets/images/nhanes-survey-design.png)
 
-[英文项目页](https://haonan-li-source.github.io/lihaonan.github.io/projects/nhanes-survey-design/) · [阅读英文课程报告](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/nhanes-survey-course-report.pdf)
+[英文项目页](https://haonan-li-source.github.io/lihaonan.github.io/projects/nhanes-survey-design/) · [NHANES 复杂抽样与 BMI 分析课程报告（英文 PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/nhanes-survey-course-report.pdf)
 
 英文原报告保留了课程分析。这里的 BMI 结果来自后来按体检权重复算的版本。
 
